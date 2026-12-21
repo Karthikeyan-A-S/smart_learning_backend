@@ -89,7 +89,12 @@ def progress(job, stage, completed=None, total=None):
         db.execute("UPDATE jobs SET stage=?,completed=?,total=? WHERE id=?", (stage,completed,total,job))
 
 
+models = {}
+
+
 def model_for(provider):
+    if provider in models:
+        return models[provider]
     if provider=="gemini":
         return os.getenv("GEMINI_MODEL") or "gemini-3.1-flash-lite"
     return os.getenv("GROQ_MODEL") or "openai/gpt-oss-120b"

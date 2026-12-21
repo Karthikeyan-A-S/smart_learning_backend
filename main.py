@@ -14,10 +14,11 @@ from contextlib import asynccontextmanager
 
 from pydantic import BaseModel, Field
 from dotenv import load_dotenv
-from fastapi import FastAPI, File, HTTPException, Request, UploadFile
+from fastapi import APIRouter, Depends, FastAPI, File, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, JSONResponse, Response
 
 import jobs
+import classroom
 import circuits
 import hashlib
 import fitz
@@ -28,6 +29,7 @@ from tracing import trace, review_data
 async def lifespan(app):
     load_dotenv(jobs.ROOT/".env")
     jobs.initialize()
+    classroom.initialize()
     scratch = jobs.DATA / "tmp"
     scratch.mkdir(exist_ok=True)
     tempfile.tempdir = str(scratch)
@@ -44,7 +46,7 @@ async def lifespan(app):
 app = FastAPI(title="Smart circuit lab backend", lifespan=lifespan)
 
 
-app.include_router(circuits.router)
+tools = APIRouter()
 
 
 def store_image(file, folder):
@@ -66,7 +68,7 @@ def store_image(file, folder):
     return image
 
 
-@app.post("/image-jobs", status_code=202)
+@tools.post("/image-jobs", status_code=202)
 def enqueue_image(file: UploadFile = File(...)):
     job = str(uuid.uuid4())
     folder = jobs.DATA / job
@@ -74,6 +76,7 @@ def enqueue_image(file: UploadFile = File(...)):
     try:
         image = store_image(file, folder)
         info = dict(name=file.filename or image.name, source=image.name)
+        classroom.register_job(job,info["name"],"image")
         with jobs.database() as db:
             db.execute("INSERT INTO jobs(id) VALUES(?)",(job,))
             db.execute("INSERT INTO checkpoints VALUES(?,?,?)",(job,"image",json.dumps(info)))
@@ -83,21 +86,21 @@ def enqueue_image(file: UploadFile = File(...)):
     return dict(job_id=job, status="queued", name=info["name"])
 
 
-@app.get("/image-jobs")
+@tools.get("/image-jobs")
 def image_jobs():
     with jobs.database() as db:
         rows = db.execute("SELECT id AS job_id,status,error,payload FROM jobs JOIN checkpoints "
                           "ON job=id WHERE name='image' ORDER BY jobs.rowid").fetchall()
-    return [dict(job_id=r["job_id"],status=r["status"],name=json.loads(r["payload"])["name"],
-                 error="Tracing failed. Retry or check the source image." if r["error"] else None) for r in rows]
+    return classroom.filter_images([dict(job_id=r["job_id"],status=r["status"],name=json.loads(r["payload"])["name"],
+                 error="Tracing failed. Retry or check the source image." if r["error"] else None) for r in rows])
 
 
-@app.get("/image-jobs/{job}/source")
+@tools.get("/image-jobs/{job}/source")
 def image_source(job: str):
     return FileResponse(jobs.DATA / job / payload(job,"image")["source"])
 
 
-@app.post("/circuits/netlist", summary="Trace a circuit image")
+@tools.post("/circuits/netlist", summary="Trace a circuit image")
 def circuit_netlist(file: UploadFile = File(...), review: bool = False):
     """Upload a PNG or JPEG. Returns the simulator netlist or a needs_review result."""
     with tempfile.TemporaryDirectory(dir=jobs.DATA) as temp:
@@ -115,7 +118,7 @@ def circuit_netlist(file: UploadFile = File(...), review: bool = False):
             raise HTTPException(503, "Circuit tracing is unavailable.") from exc
 
 
-@app.post("/jobs", status_code=202)
+@tools.post("/jobs", status_code=202)
 def upload(file: UploadFile = File(...), provider: Literal["gemini", "groq", "none"] = "gemini"):
     if b"%PDF-" not in file.file.read(1024):
         raise HTTPException(400, "Upload a PDF document.")
@@ -124,6 +127,7 @@ def upload(file: UploadFile = File(...), provider: Literal["gemini", "groq", "no
     folder = jobs.DATA / job
     folder.mkdir()
     try:
+        classroom.register_job(job,Path(file.filename or "Manual").stem,"pdf")
         with (folder/"upload.pdf").open("xb") as dest:
             shutil.copyfileobj(file.file,dest)
             dest.flush()
@@ -137,7 +141,7 @@ def upload(file: UploadFile = File(...), provider: Literal["gemini", "groq", "no
     return dict(job_id=job,status="queued",status_url=f"/jobs/{job}",result_url=f"/jobs/{job}/result")
 
 
-@app.get("/jobs/{job}")
+@tools.get("/jobs/{job}")
 def status(job: str):
     with jobs.database() as db:
         row = db.execute("SELECT id AS job_id,status,stage,completed,total,error FROM jobs WHERE id=?",(job,)).fetchone()
@@ -182,7 +186,7 @@ def reviewed_payload(job, name):
     return data
 
 
-@app.get("/jobs/{job}/result")
+@tools.get("/jobs/{job}/result")
 def result(job: str):
     state = status(job)
     if state["status"] == "failed":
@@ -194,7 +198,7 @@ def result(job: str):
     return json.loads(image[0]) if image else reviewed_payload(job,"result")
 
 
-@app.delete("/jobs/{job}")
+@tools.delete("/jobs/{job}")
 def delete_job(job: uuid.UUID):
     key = str(job)
     folder = jobs.DATA / key
@@ -211,10 +215,13 @@ def delete_job(job: uuid.UUID):
             shutil.rmtree(folder)
         db.execute("DELETE FROM checkpoints WHERE job=?", (key,))
         db.execute("DELETE FROM jobs WHERE id=?", (key,))
+    if classroom.identity.get():
+        with classroom.engine.begin() as db:
+            classroom.query(db,"DELETE FROM documents WHERE job=:j",j=key)
     return {"deleted":key}
 
 
-@app.get("/jobs/{job}/artifacts/{artifact_id}")
+@tools.get("/jobs/{job}/artifacts/{artifact_id}")
 def artifact(job: str, artifact_id: str):
     filename = payload(job,"artifacts").get(artifact_id)
     if not filename:
@@ -222,7 +229,7 @@ def artifact(job: str, artifact_id: str):
     return FileResponse(jobs.DATA/job/filename,media_type="image/png")
 
 
-@app.post("/jobs/{job}/retry", status_code=202)
+@tools.post("/jobs/{job}/retry", status_code=202)
 def retry(job: str, provider: Literal["gemini", "groq", "none"] | None = None):
     with jobs.database() as db:
         updated = db.execute("UPDATE jobs SET status='queued', stage='retry', error=NULL, completed=NULL, total=NULL "
@@ -234,7 +241,7 @@ def retry(job: str, provider: Literal["gemini", "groq", "none"] | None = None):
     return {"job_id":job, "status":"queued"}
 
 
-@app.get("/jobs/{job}/figures")
+@tools.get("/jobs/{job}/figures")
 def figures(job: str):
     return reviewed_payload(job, "figures")
 
@@ -259,8 +266,14 @@ def change_lesson(job, index=None, provider=None, revision=None):
                     continue
                 key=f"jobs-{job}-artifacts-{f['id']}"
                 row=db.execute("SELECT netlist FROM circuit_versions WHERE id=? ORDER BY revision DESC LIMIT 1",(key,)).fetchone()
-                if row:
-                    f.update(netlist=json.loads(row[0]),assumptions=[],component_labels={},review_status="ready")
+                account = classroom.identity.get()
+                if account:
+                    with classroom.engine.connect() as pg:
+                        latest=classroom.query(pg,"SELECT netlist FROM netlists WHERE owner=:u AND id=:i ORDER BY revision DESC LIMIT 1",u=account["id"],i=key).scalar()
+                else:
+                    latest=json.loads(row[0]) if row else None
+                if latest:
+                    f.update(netlist=latest,assumptions=[],component_labels={},review_status="ready")
         source,selected,controls=jobs.observation(context["figures"])
         context.update(observation_source=source,figure_ref=selected["id"] if selected else None,available_controls=controls)
         model=jobs.model_for(provider)
@@ -278,8 +291,8 @@ def change_lesson(job, index=None, provider=None, revision=None):
     return save_experiments(job,data,previous)
 
 
-@app.patch("/jobs/{job}/experiments/{index}")
-@app.delete("/jobs/{job}/experiments/{index}")
+@tools.patch("/jobs/{job}/experiments/{index}")
+@tools.delete("/jobs/{job}/experiments/{index}")
 def edit_experiment(job: str,index: int,revision: int,request: Request,name: str = ""):
     if status(job)["status"]!="succeeded":
         raise HTTPException(409,"Finish processing before editing experiments.")
@@ -299,7 +312,7 @@ def edit_experiment(job: str,index: int,revision: int,request: Request,name: str
     return save_experiments(job,data,revision)
 
 
-@app.get("/jobs/{job}/pages/{number}")
+@tools.get("/jobs/{job}/pages/{number}")
 def source_page(job: uuid.UUID, number: int):
     pdf = jobs.DATA / str(job) / "upload.pdf"
     if not pdf.is_file():
@@ -313,7 +326,7 @@ def source_page(job: uuid.UUID, number: int):
                         media_type="image/png")
 
 
-@app.post("/jobs/{job}/experiments/{index}/diagrams")
+@tools.post("/jobs/{job}/experiments/{index}/diagrams")
 def attach_diagram(job: uuid.UUID, index: int, revision: int, file: UploadFile = File(...)):
     job = str(job)
     if status(job)["status"] != "succeeded":
@@ -382,7 +395,7 @@ class WrittenLesson(BaseModel):
     content: str = Field(max_length=100000)
 
 
-@app.put("/jobs/{job}/lessons/{index}")
+@tools.put("/jobs/{job}/lessons/{index}")
 def write_lesson(job: str, index: int, revision: int, lesson: WrittenLesson):
     if status(job)["status"] != "succeeded":
         raise HTTPException(409, "Wait for processing to finish.")
@@ -399,22 +412,22 @@ def write_lesson(job: str, index: int, revision: int, lesson: WrittenLesson):
     return save_experiments(job, data, revision)
 
 
-@app.post("/jobs/{job}/lessons/{index}")
+@tools.post("/jobs/{job}/lessons/{index}")
 def generate_lesson(job: str,index: int,provider: Provider,revision: int | None = None):
     return change_lesson(job,index,provider,revision)
 
 
-@app.delete("/jobs/{job}/lessons/{index}")
+@tools.delete("/jobs/{job}/lessons/{index}")
 def delete_lesson(job: str,index: int,revision: int | None = None):
     return change_lesson(job,index,revision=revision)
 
 
-@app.delete("/jobs/{job}/lessons")
+@tools.delete("/jobs/{job}/lessons")
 def delete_pdf_lessons(job: str,revision: int | None = None):
     return change_lesson(job,revision=revision)
 
 
-@app.post("/circuits/orientation")
+@tools.post("/circuits/orientation")
 def check_orientation(label: str, file: UploadFile = File(...),
                       mode: Literal["gray","contrast","binary"]="gray"):
     from smart_pipeline.confidence import MIN_CONFIDENCE
@@ -434,3 +447,19 @@ def check_orientation(label: str, file: UploadFile = File(...),
             raise HTTPException(504,"Orientation check timed out.")
         except (OSError,subprocess.CalledProcessError,ValueError):
             raise HTTPException(503,"Orientation check failed. Check the crop and local V3 model.")
+
+@app.middleware("http")
+async def same_origin(request,call_next):
+    if request.method not in ("GET","HEAD","OPTIONS"):
+        origin=request.headers.get("origin")
+        if request.headers.get("sec-fetch-site")=="cross-site" or (origin and origin not in
+            ("https://"+request.headers["host"],"http://"+request.headers["host"])):
+            return JSONResponse({"detail":"Cross-site request refused."},403)
+    response=await call_next(request)
+    response.headers["Cache-Control"]="private, no-store"
+    response.headers["X-Content-Type-Options"]="nosniff"
+    return response
+
+
+app.include_router(classroom.router)
+app.include_router(tools,dependencies=[Depends(classroom.guard)])

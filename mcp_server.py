@@ -2,15 +2,19 @@
 from uuid import UUID
 from typing import Literal
 import base64
+import os
 import httpx
 from mcp.server.fastmcp import FastMCP
 
 mcp = FastMCP("Circuit Lab")
-API = "http://127.0.0.1:8001"
+API = "http://127.0.0.1:8015"
 
 
 def call(path, **kwargs):
-    with httpx.Client(base_url=API, timeout=630, trust_env=False) as client:
+    session=os.getenv("LAB_SESSION")
+    if not session:
+        raise RuntimeError("Set LAB_SESSION in the local MCP process to an active Smart Learning session.")
+    with httpx.Client(base_url=API, cookies={"lab_session":session}, timeout=630, trust_env=False) as client:
         response = client.request("POST" if kwargs else "GET", path, **kwargs)
         response.raise_for_status()
         return response.json()
