@@ -5,13 +5,14 @@ from unittest.mock import patch
 from fastapi.testclient import TestClient
 import jobs
 import main
+from test_support import test_api
 
 
 class CircuitSaveTests(unittest.TestCase):
     def test_real_simulation_and_revisions(self):
         with tempfile.TemporaryDirectory() as folder, patch.object(jobs,"DATA",Path(folder)):
             jobs.initialize()
-            client=TestClient(main.app)
+            client=TestClient(test_api)
             net=dict(version=1,name="RC",duration=.005,probe="R1.b",parts=[
                 dict(id="V1",k="V",value=1,x=100,y=100,rotation=0),
                 dict(id="R1",k="R",value=1000,x=200,y=50,rotation=0),

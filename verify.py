@@ -13,6 +13,7 @@ from unittest.mock import patch
 from fastapi.testclient import TestClient
 import jobs
 import main
+from test_support import test_api
 
 LESSON = {
     "title":"Forward bias",
@@ -57,7 +58,7 @@ def check(pdf):
     with tempfile.TemporaryDirectory(dir=jobs.DATA) as tmp:
         jobs.DATA = Path(tmp)
         jobs.initialize()
-        client = TestClient(main.app)
+        client = TestClient(test_api)
         assert client.get("/jobs/missing/result").status_code == 404
         with pdf.open("rb") as stream:
             response = client.post("/jobs?provider=groq", files={"file":("sample.pdf",stream,"application/pdf")})
@@ -68,7 +69,7 @@ def check(pdf):
         crash = """import jobs,os,sys,threading
 from pathlib import Path
 jobs.DATA=Path(sys.argv[1])
-jobs.generate=lambda context,model:os._exit(17)
+jobs.generate=lambda context,model,provider:os._exit(17)
 jobs.work(threading.Event())"""
         worker = subprocess.run([sys.executable,"-B","-c",crash,tmp],cwd=jobs.ROOT,timeout=700)
         assert worker.returncode == 17
@@ -82,7 +83,7 @@ jobs.work(threading.Event())"""
             return {"choices":[{"message":{"content":json.dumps(LESSON)}}]}
         with patch.object(jobs,"trace",side_effect=AssertionError("Repeated trace")), \
              patch.dict(os.environ,{"GROQ_API_KEY":"fixture","TAVILY_API_KEY":"unused"}),patch("lessons.post",side_effect=provider), \
-             TestClient(main.app) as restarted:
+             TestClient(test_api) as restarted:
             for _ in range(150):
                 reply = restarted.get(base+"/result")
                 if reply.status_code != 202:

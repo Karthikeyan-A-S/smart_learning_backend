@@ -10,6 +10,7 @@ import fitz
 from fastapi.testclient import TestClient
 import jobs
 import main
+from test_support import test_api
 
 
 class WorkspaceTests(unittest.TestCase):
@@ -17,7 +18,7 @@ class WorkspaceTests(unittest.TestCase):
         root=self.enterContext(tempfile.TemporaryDirectory())
         self.enterContext(patch.object(jobs,"DATA",Path(root)))
         jobs.initialize()
-        self.client=TestClient(main.app)
+        self.client=TestClient(test_api)
 
     def test_serial_images(self):
         pix=fitz.Pixmap(fitz.csRGB,fitz.IRect(0,0,8,8),False)

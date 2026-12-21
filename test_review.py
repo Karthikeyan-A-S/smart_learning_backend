@@ -8,6 +8,7 @@ from urllib.error import HTTPError
 import jobs
 import lessons
 import main
+from test_support import test_api
 from fastapi.testclient import TestClient
 from smart_pipeline.confidence import MIN_CONFIDENCE, recheck, review_netlist
 
@@ -45,7 +46,7 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(data["review"]["crossings"],marks[:2])
 
     def test_orientation_rejects_invalid_input(self):
-        client=TestClient(main.app)
+        client=TestClient(test_api)
         for label in ("unknown","jfet"):
             res=client.post("/circuits/orientation",params={"label":label},files={"file":("crop.png",b"invalid")})
             self.assertEqual(res.status_code,422)
@@ -104,7 +105,7 @@ class ReviewTests(unittest.TestCase):
                     jobs.process("test")
             with jobs.database() as db:
                 db.execute("UPDATE jobs SET status='failed',error='429'")
-            client=TestClient(main.app)
+            client=TestClient(test_api)
             self.assertEqual(client.get("/jobs/test/figures").json()["experiments"][0]["title"],"Test")
             self.assertEqual(client.post("/jobs/test/retry").status_code,202)
             self.assertEqual(client.post("/jobs/test/retry").status_code,409)
@@ -114,7 +115,7 @@ class ReviewTests(unittest.TestCase):
     def test_provider_and_empty_diagrams(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(jobs,"DATA",Path(tmp)):
             jobs.initialize()
-            client = TestClient(main.app)
+            client = TestClient(test_api)
             upload = {"file":("test.pdf",b"%PDF-test","application/pdf")}
             self.assertEqual(client.post("/jobs?provider=invalid",files=upload).status_code,422)
             for provider in ("gemini","groq"):
@@ -131,7 +132,7 @@ class ReviewTests(unittest.TestCase):
     def test_diagram_lessons(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(jobs,"DATA",Path(tmp)):
             jobs.initialize()
-            client=TestClient(main.app)
+            client=TestClient(test_api)
             job=client.post("/jobs",files={"file":("lab.pdf",b"%PDF-test","application/pdf")}).json()["job_id"]
             exp=dict(title="Lab",text="Circuit evidence",figures=[dict(id="d"+str(n),kind="circuit",page=n) for n in (1,2)])
             def generate(item, model, provider):

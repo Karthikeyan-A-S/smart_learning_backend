@@ -1,4 +1,27 @@
-# Smart backend
+# Smart Learning backend
+
+## Classroom application
+
+From this configured Windows workspace, run `backend\.venv\Scripts\python.exe backend\serve.py` at the workspace root. Open http://127.0.0.1:5175. The server serves only the built frontend and the API. Rebuild from frontend with `npm.cmd run build` after client changes. Stop the development servers before using this port.
+
+On first start, open `backend/data/first-admin-code.txt` locally. Use that code and a new email and password to set up the first admin. The server removes the code after use. The admin inherits existing manuals and saved circuits. Never share the code, session cookie or database password. Students register through the site. In People, admins can create teachers, change roles or disable accounts. Use Administration to transfer courses or classrooms before demoting their owner. Source manuals remain with the uploader.
+
+### Storage
+
+The default local Windows install uses PostgreSQL 17 on 127.0.0.1 port 55437. Install its binaries once from backend with `npm.cmd install --prefix data/pg-tools --ignore-scripts @embedded-postgres/windows-x64@17.12.0-beta.19`. Startup initializes the database and applies Alembic migrations. To stop the local database after the app has exited, run `data\pg-tools\node_modules\@embedded-postgres\windows-x64\native\bin\pg_ctl.exe -D data/classroom-pg -m fast stop` from backend.
+
+For an external PostgreSQL 15+ database, set `CLASSROOM_DATABASE_URL=postgresql+psycopg://user:password@host:5432/database` in backend/.env before first start. For a fresh Docker installation set POSTGRES_PASSWORD, run `docker compose up -d --wait` in backend, then use the lab user, classroom database and port 55438 in the URL. Keep this database paired with the same data folder. Changing the URL selects a different database. For a hosted installation use HTTPS, set LAB_SECURE_COOKIE=1, supply a trusted reverse proxy such as nginx.example.conf and restrict access to the data directory.
+
+PostgreSQL stores accounts, sessions, permissions, document ownership, netlist history, editable lessons and published snapshots. SQLite still holds the job queue and intermediate processing checkpoints. On initial migration PostgreSQL imports all existing job IDs, completed results and saved circuit versions once. The source files are kept in place. Back up PostgreSQL and the upload folders plus jobs.sqlite3 together. Exclude credentials from version control. A Git checkout alone does not restore user material.
+
+### Verification
+
+From backend, run `.\.venv\Scripts\python.exe -m unittest discover` then `.\.venv\Scripts\python.exe verify_school.py` after a frontend build. These use a disposable PostgreSQL schema and temporary uploads. Set CLASSROOM_TEST_URL to use a dedicated external test database. Browser tests require Chrome.
+
+### Processing API
+
+The routes below require a signed-in user. The following legacy API examples assume you pass your session cookie. For the stdio MCP client set LAB_SESSION to the current lab_session cookie only in the local process environment. The API and web client share the same origin when started via serve.py. For development use the split server commands below.
+
 
 This local FastAPI service accepts a searchable lab PDF and returns a separate student lesson for each circuit diagram, with one lesson for an experiment without circuits. The service stores uploads, rendered figures, pipeline output, SQLite job state and checkpoints in `data/`. It calls the bundled `smart_pipeline/pipeline.py` with that pipeline's prepared interpreter and the YOLO26m V5.0 A and Orientation V3 weights listed in [model_paths.py](smart_pipeline/model_paths.py).
 
@@ -16,13 +39,13 @@ if (!(Test-Path .env)) { Copy-Item .env.example .env }
 Choose Gemini or Groq on the website before upload or retry. The API accepts `?provider=gemini` (default for new uploads) or `?provider=groq`. Configure keys only in the backend .env. Gemini uses `GEMINI_API_KEY` or the existing `GOOGLE_API_KEY` and defaults to `gemini-3.1-flash-lite`. Groq uses `GROQ_API_KEY` and defaults to `openai/gpt-oss-120b`. Override the models with `GEMINI_MODEL` and `GROQ_MODEL`. Only the selected provider receives lesson evidence. Circuit tracing stays local.
 
 ```powershell
-.\.venv\Scripts\python.exe -B -m uvicorn main:app --host 127.0.0.1 --port 8001
+.\.venv\Scripts\python.exe -B -m uvicorn main:app --host 127.0.0.1 --port 8015
 ```
 
-Open **http://127.0.0.1:8001/docs** to upload and inspect results. For PowerShell 7:
+Open **http://127.0.0.1:8015/docs** to upload and inspect results. For PowerShell 7:
 
 ```powershell
-$api = "http://127.0.0.1:8001"
+$api = "http://127.0.0.1:8015"
 $job = Invoke-RestMethod -Method Post -Uri "$api/jobs" -Form @{ file = Get-Item "$env:USERPROFILE\Downloads\Expt_1.pdf" }
 do {
     $state = Invoke-RestMethod ($api + $job.status_url)
@@ -68,7 +91,7 @@ This check uses the real PDF and tracing models, interrupts a worker after traci
 Use **POST /circuits/netlist** in Swagger, choose a PNG or JPEG in the `file` field, and click **Execute**. The response body contains the simulator netlist as soon as tracing finishes. An uncertain trace returns `status: needs_review` with a reason and a candidate netlist when available. This endpoint runs locally without API keys.
 
 ```powershell
-curl.exe -F "file=@D:/smart_learning/backend/smart_pipeline/examples/vd/vd.png" http://127.0.0.1:8001/circuits/netlist
+curl.exe -F "file=@D:/smart_learning/backend/smart_pipeline/examples/vd/vd.png" http://127.0.0.1:8015/circuits/netlist
 ```
 
 ## Confidence and manual review
@@ -83,7 +106,7 @@ An adjustable RPS maps to V with zero drive and an editable DC bias. The lower p
 
 Use `POST /circuits/netlist?review=true` to include source coordinates, pins, electrical groups and paths. The default endpoint still returns simulator JSON. PDF processing excludes figures with zero detected circuit components.
 
-The local stdio MCP server uses the FastAPI process at http://127.0.0.1:8001. Start the API first. A client launches the server with the command and arguments in [mcp.example.json](mcp.example.json). For a new installation, run `uv venv .mcp-venv --python 3.12` then `uv pip install --python .mcp-venv/Scripts/python.exe mcp==1.30.0` in the backend directory.
+The local stdio MCP server uses the FastAPI process at http://127.0.0.1:8015. Start the API first. A client launches the server with the command and arguments in [mcp.example.json](mcp.example.json). For a new installation, run `uv venv .mcp-venv --python 3.12` then `uv pip install --python .mcp-venv/Scripts/python.exe mcp==1.30.0` in the backend directory.
 
 - `trace_circuit` accepts base64 PNG or JPEG content and returns a netlist or review warning.
 - `submit_lab` accepts a base64 PDF and an explicit provider. This sends extracted evidence to that provider.
