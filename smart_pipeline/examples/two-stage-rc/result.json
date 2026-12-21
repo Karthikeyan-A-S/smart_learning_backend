@@ -1,0 +1,11224 @@
+{
+  "schema_version": 1,
+  "source": "D:\\smart_learning\\smart_pipeline\\examples\\two-stage-rc\\Two-Stage-R-C-Coupled-Transistor-Amplifier-34.jpg",
+  "coordinates": "original image pixels, x/y",
+  "original_size": [
+    424,
+    303
+  ],
+  "working_size": [
+    424,
+    303
+  ],
+  "original_to_working": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      -0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "preprocessing": [],
+  "ocr_engine": "craft-parseq",
+  "texts": [
+    {
+      "text": "Vcc",
+      "confidence": 0.9924231767654419,
+      "uncertain": false,
+      "polygon": [
+        [
+          201.333,
+          2.667
+        ],
+        [
+          224.0,
+          2.667
+        ],
+        [
+          224.0,
+          18.667
+        ],
+        [
+          201.333,
+          18.667
+        ]
+      ],
+      "bbox": [
+        201.333,
+        2.667,
+        224.0,
+        18.667
+      ]
+    },
+    {
+      "text": "p+",
+      "confidence": 0.9110473990440369,
+      "uncertain": false,
+      "polygon": [
+        [
+          188.0,
+          6.667
+        ],
+        [
+          201.333,
+          6.667
+        ],
+        [
+          201.333,
+          16.0
+        ],
+        [
+          188.0,
+          16.0
+        ]
+      ],
+      "bbox": [
+        188.0,
+        6.667,
+        201.333,
+        16.0
+      ]
+    },
+    {
+      "text": "Rc",
+      "confidence": 0.9353876709938049,
+      "uncertain": false,
+      "polygon": [
+        [
+          149.333,
+          68.0
+        ],
+        [
+          166.667,
+          68.0
+        ],
+        [
+          166.667,
+          82.667
+        ],
+        [
+          149.333,
+          82.667
+        ]
+      ],
+      "bbox": [
+        149.333,
+        68.0,
+        166.667,
+        82.667
+      ]
+    },
+    {
+      "text": "Rc",
+      "confidence": 0.9047141075134277,
+      "uncertain": false,
+      "polygon": [
+        [
+          296.0,
+          68.0
+        ],
+        [
+          312.0,
+          68.0
+        ],
+        [
+          312.0,
+          82.667
+        ],
+        [
+          296.0,
+          82.667
+        ]
+      ],
+      "bbox": [
+        296.0,
+        68.0,
+        312.0,
+        82.667
+      ]
+    },
+    {
+      "text": "R1",
+      "confidence": 0.9946932792663574,
+      "uncertain": false,
+      "polygon": [
+        [
+          248.0,
+          81.333
+        ],
+        [
+          262.667,
+          81.333
+        ],
+        [
+          262.667,
+          94.667
+        ],
+        [
+          248.0,
+          94.667
+        ]
+      ],
+      "bbox": [
+        248.0,
+        81.333,
+        262.667,
+        94.667
+      ]
+    },
+    {
+      "text": "Cc",
+      "confidence": 0.9155599474906921,
+      "uncertain": false,
+      "polygon": [
+        [
+          317.333,
+          86.667
+        ],
+        [
+          333.333,
+          86.667
+        ],
+        [
+          333.333,
+          100.0
+        ],
+        [
+          317.333,
+          100.0
+        ]
+      ],
+      "bbox": [
+        317.333,
+        86.667,
+        333.333,
+        100.0
+      ]
+    },
+    {
+      "text": "cc",
+      "confidence": 0.9623639583587646,
+      "uncertain": false,
+      "polygon": [
+        [
+          164.0,
+          89.333
+        ],
+        [
+          177.333,
+          89.333
+        ],
+        [
+          177.333,
+          100.0
+        ],
+        [
+          164.0,
+          100.0
+        ]
+      ],
+      "bbox": [
+        164.0,
+        89.333,
+        177.333,
+        100.0
+      ]
+    },
+    {
+      "text": "Q2",
+      "confidence": 0.9949167370796204,
+      "uncertain": false,
+      "polygon": [
+        [
+          305.333,
+          136.0
+        ],
+        [
+          321.333,
+          136.0
+        ],
+        [
+          321.333,
+          150.667
+        ],
+        [
+          305.333,
+          150.667
+        ]
+      ],
+      "bbox": [
+        305.333,
+        136.0,
+        321.333,
+        150.667
+      ]
+    },
+    {
+      "text": "Q1",
+      "confidence": 0.9810855388641357,
+      "uncertain": false,
+      "polygon": [
+        [
+          158.667,
+          138.667
+        ],
+        [
+          172.0,
+          138.667
+        ],
+        [
+          172.0,
+          150.667
+        ],
+        [
+          158.667,
+          150.667
+        ]
+      ],
+      "bbox": [
+        158.667,
+        138.667,
+        172.0,
+        150.667
+      ]
+    },
+    {
+      "text": "RL",
+      "confidence": 0.9950252175331116,
+      "uncertain": false,
+      "polygon": [
+        [
+          345.333,
+          170.667
+        ],
+        [
+          358.667,
+          170.667
+        ],
+        [
+          358.667,
+          182.667
+        ],
+        [
+          345.333,
+          182.667
+        ]
+      ],
+      "bbox": [
+        345.333,
+        170.667,
+        358.667,
+        182.667
+      ]
+    },
+    {
+      "text": "V",
+      "confidence": 0.679013729095459,
+      "uncertain": true,
+      "polygon": [
+        [
+          386.667,
+          174.667
+        ],
+        [
+          396.0,
+          174.667
+        ],
+        [
+          396.0,
+          185.333
+        ],
+        [
+          386.667,
+          185.333
+        ]
+      ],
+      "bbox": [
+        386.667,
+        174.667,
+        396.0,
+        185.333
+      ]
+    },
+    {
+      "text": "SIGNAL",
+      "confidence": 0.9993798136711121,
+      "uncertain": false,
+      "polygon": [
+        [
+          26.667,
+          176.0
+        ],
+        [
+          64.0,
+          176.0
+        ],
+        [
+          64.0,
+          189.333
+        ],
+        [
+          26.667,
+          189.333
+        ]
+      ],
+      "bbox": [
+        26.667,
+        176.0,
+        64.0,
+        189.333
+      ]
+    },
+    {
+      "text": "out",
+      "confidence": 0.9948767423629761,
+      "uncertain": false,
+      "polygon": [
+        [
+          393.333,
+          177.333
+        ],
+        [
+          410.667,
+          177.333
+        ],
+        [
+          410.667,
+          188.0
+        ],
+        [
+          393.333,
+          188.0
+        ]
+      ],
+      "bbox": [
+        393.333,
+        177.333,
+        410.667,
+        188.0
+      ]
+    },
+    {
+      "text": "R2",
+      "confidence": 0.9910303950309753,
+      "uncertain": false,
+      "polygon": [
+        [
+          248.0,
+          186.667
+        ],
+        [
+          264.0,
+          186.667
+        ],
+        [
+          264.0,
+          200.0
+        ],
+        [
+          248.0,
+          200.0
+        ]
+      ],
+      "bbox": [
+        248.0,
+        186.667,
+        264.0,
+        200.0
+      ]
+    },
+    {
+      "text": "Ns",
+      "confidence": 0.7060088515281677,
+      "uncertain": true,
+      "polygon": [
+        [
+          34.667,
+          202.667
+        ],
+        [
+          48.0,
+          202.667
+        ],
+        [
+          48.0,
+          216.0
+        ],
+        [
+          34.667,
+          216.0
+        ]
+      ],
+      "bbox": [
+        34.667,
+        202.667,
+        48.0,
+        216.0
+      ]
+    },
+    {
+      "text": "CE",
+      "confidence": 0.9958427548408508,
+      "uncertain": false,
+      "polygon": [
+        [
+          338.667,
+          209.333
+        ],
+        [
+          354.667,
+          209.333
+        ],
+        [
+          354.667,
+          224.0
+        ],
+        [
+          338.667,
+          224.0
+        ]
+      ],
+      "bbox": [
+        338.667,
+        209.333,
+        354.667,
+        224.0
+      ]
+    },
+    {
+      "text": "RE",
+      "confidence": 0.9914488792419434,
+      "uncertain": false,
+      "polygon": [
+        [
+          296.0,
+          213.333
+        ],
+        [
+          312.0,
+          213.333
+        ],
+        [
+          312.0,
+          229.333
+        ],
+        [
+          296.0,
+          229.333
+        ]
+      ],
+      "bbox": [
+        296.0,
+        213.333,
+        312.0,
+        229.333
+      ]
+    },
+    {
+      "text": "RE",
+      "confidence": 0.9849715232849121,
+      "uncertain": false,
+      "polygon": [
+        [
+          150.667,
+          214.667
+        ],
+        [
+          166.667,
+          214.667
+        ],
+        [
+          166.667,
+          228.0
+        ],
+        [
+          150.667,
+          228.0
+        ]
+      ],
+      "bbox": [
+        150.667,
+        214.667,
+        166.667,
+        228.0
+      ]
+    },
+    {
+      "text": "Fig.",
+      "confidence": 0.997984766960144,
+      "uncertain": false,
+      "polygon": [
+        [
+          48.0,
+          281.333
+        ],
+        [
+          72.0,
+          281.333
+        ],
+        [
+          72.0,
+          300.0
+        ],
+        [
+          48.0,
+          300.0
+        ]
+      ],
+      "bbox": [
+        48.0,
+        281.333,
+        72.0,
+        300.0
+      ]
+    },
+    {
+      "text": "16.12",
+      "confidence": 0.9983064532279968,
+      "uncertain": false,
+      "polygon": [
+        [
+          70.667,
+          281.333
+        ],
+        [
+          104.0,
+          281.333
+        ],
+        [
+          104.0,
+          297.333
+        ],
+        [
+          70.667,
+          297.333
+        ]
+      ],
+      "bbox": [
+        70.667,
+        281.333,
+        104.0,
+        297.333
+      ]
+    },
+    {
+      "text": "Two-Stage",
+      "confidence": 0.9992057681083679,
+      "uncertain": false,
+      "polygon": [
+        [
+          113.444,
+          280.239
+        ],
+        [
+          176.409,
+          282.09
+        ],
+        [
+          175.909,
+          299.095
+        ],
+        [
+          112.944,
+          297.243
+        ]
+      ],
+      "bbox": [
+        112.944,
+        280.239,
+        176.409,
+        299.095
+      ]
+    },
+    {
+      "text": "R-C",
+      "confidence": 0.9988378286361694,
+      "uncertain": false,
+      "polygon": [
+        [
+          177.333,
+          281.333
+        ],
+        [
+          204.0,
+          281.333
+        ],
+        [
+          204.0,
+          297.333
+        ],
+        [
+          177.333,
+          297.333
+        ]
+      ],
+      "bbox": [
+        177.333,
+        281.333,
+        204.0,
+        297.333
+      ]
+    },
+    {
+      "text": "Coupled",
+      "confidence": 0.9981788396835327,
+      "uncertain": false,
+      "polygon": [
+        [
+          204.0,
+          281.333
+        ],
+        [
+          256.0,
+          281.333
+        ],
+        [
+          256.0,
+          300.0
+        ],
+        [
+          204.0,
+          300.0
+        ]
+      ],
+      "bbox": [
+        204.0,
+        281.333,
+        256.0,
+        300.0
+      ]
+    },
+    {
+      "text": "Transistor",
+      "confidence": 0.9993682503700256,
+      "uncertain": false,
+      "polygon": [
+        [
+          254.788,
+          280.965
+        ],
+        [
+          316.396,
+          283.429
+        ],
+        [
+          315.796,
+          298.445
+        ],
+        [
+          254.187,
+          295.981
+        ]
+      ],
+      "bbox": [
+        254.187,
+        280.965,
+        316.396,
+        298.445
+      ]
+    },
+    {
+      "text": "Amplifier",
+      "confidence": 0.9979509115219116,
+      "uncertain": false,
+      "polygon": [
+        [
+          316.0,
+          281.333
+        ],
+        [
+          374.667,
+          281.333
+        ],
+        [
+          374.667,
+          300.0
+        ],
+        [
+          316.0,
+          300.0
+        ]
+      ],
+      "bbox": [
+        316.0,
+        281.333,
+        374.667,
+        300.0
+      ]
+    },
+    {
+      "text": "R1",
+      "confidence": 0.9289842247962952,
+      "uncertain": false,
+      "polygon": [
+        [
+          102.0,
+          87.0
+        ],
+        [
+          113.0,
+          87.0
+        ],
+        [
+          113.0,
+          97.0
+        ],
+        [
+          102.0,
+          97.0
+        ]
+      ],
+      "reader": "PP-OCRv4 glyph crop",
+      "bbox": [
+        102.0,
+        87.0,
+        113.0,
+        97.0
+      ]
+    },
+    {
+      "text": "Cin",
+      "confidence": 0.9982925852139791,
+      "uncertain": false,
+      "polygon": [
+        [
+          62.0,
+          125.0
+        ],
+        [
+          76.0,
+          125.0
+        ],
+        [
+          76.0,
+          136.0
+        ],
+        [
+          62.0,
+          136.0
+        ]
+      ],
+      "reader": "PP-OCRv4 glyph crop",
+      "bbox": [
+        62.0,
+        125.0,
+        76.0,
+        136.0
+      ]
+    },
+    {
+      "text": "R2",
+      "confidence": 0.9916722774505615,
+      "uncertain": false,
+      "polygon": [
+        [
+          101.0,
+          196.0
+        ],
+        [
+          113.0,
+          196.0
+        ],
+        [
+          113.0,
+          206.0
+        ],
+        [
+          101.0,
+          206.0
+        ]
+      ],
+      "reader": "PP-OCRv4 glyph crop",
+      "bbox": [
+        101.0,
+        196.0,
+        113.0,
+        206.0
+      ]
+    },
+    {
+      "text": "Ce",
+      "confidence": 0.7625667452812195,
+      "uncertain": true,
+      "polygon": [
+        [
+          193.0,
+          211.0
+        ],
+        [
+          206.0,
+          211.0
+        ],
+        [
+          206.0,
+          222.0
+        ],
+        [
+          193.0,
+          222.0
+        ]
+      ],
+      "reader": "PP-OCRv4 glyph crop",
+      "bbox": [
+        193.0,
+        211.0,
+        206.0,
+        222.0
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "c0",
+      "class": "resistor",
+      "score": 0.8994185328483582,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.508455753326416
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.7103548645973206
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.5743743181228638
+        }
+      },
+      "polygon": [
+        [
+          87.0,
+          65.0
+        ],
+        [
+          101.0,
+          65.0
+        ],
+        [
+          101.0,
+          118.0
+        ],
+        [
+          87.0,
+          118.0
+        ]
+      ],
+      "pins": [
+        "p0",
+        "p1"
+      ],
+      "terminal_axis_degrees": 90.0
+    },
+    {
+      "id": "c1",
+      "class": "resistor",
+      "score": 0.8983762264251709,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.45869964361190796
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.7595080137252808
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.6194605827331543
+        }
+      },
+      "polygon": [
+        [
+          283.0,
+          199.0
+        ],
+        [
+          298.0,
+          199.0
+        ],
+        [
+          298.0,
+          240.0
+        ],
+        [
+          283.0,
+          240.0
+        ]
+      ],
+      "pins": [
+        "p2",
+        "p3"
+      ],
+      "terminal_axis_degrees": 91.36
+    },
+    {
+      "id": "c2",
+      "class": "resistor",
+      "score": 0.8941487073898315,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.4833901822566986
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.7362778782844543
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.5883782505989075
+        }
+      },
+      "polygon": [
+        [
+          87.0,
+          171.0
+        ],
+        [
+          102.0,
+          171.0
+        ],
+        [
+          102.0,
+          225.0
+        ],
+        [
+          87.0,
+          225.0
+        ]
+      ],
+      "pins": [
+        "p4",
+        "p5"
+      ],
+      "terminal_axis_degrees": 90.0
+    },
+    {
+      "id": "c3",
+      "class": "resistor",
+      "score": 0.8936808705329895,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.5020357966423035
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.7204560041427612
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.6038959622383118
+        }
+      },
+      "polygon": [
+        [
+          234.0,
+          171.0
+        ],
+        [
+          248.0,
+          171.0
+        ],
+        [
+          248.0,
+          225.0
+        ],
+        [
+          234.0,
+          225.0
+        ]
+      ],
+      "pins": [
+        "p6",
+        "p7"
+      ],
+      "terminal_axis_degrees": 91.04
+    },
+    {
+      "id": "c4",
+      "class": "voltage",
+      "score": 0.8921982645988464,
+      "raw_orientation": {
+        "direction": {
+          "label": "down",
+          "score": 0.9783990979194641
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.8647167086601257
+        },
+        "marking": {
+          "label": "unspecified",
+          "score": 0.7852270007133484
+        }
+      },
+      "polygon": [
+        [
+          14.0,
+          188.0
+        ],
+        [
+          33.0,
+          188.0
+        ],
+        [
+          33.0,
+          207.0
+        ],
+        [
+          14.0,
+          207.0
+        ]
+      ],
+      "pins": [
+        "p8",
+        "p9"
+      ]
+    },
+    {
+      "id": "c5",
+      "class": "resistor",
+      "score": 0.8891696929931641,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.4212902784347534
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.730341911315918
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.5824211835861206
+        }
+      },
+      "polygon": [
+        [
+          137.0,
+          199.0
+        ],
+        [
+          151.0,
+          199.0
+        ],
+        [
+          151.0,
+          240.0
+        ],
+        [
+          137.0,
+          240.0
+        ]
+      ],
+      "pins": [
+        "p10",
+        "p11"
+      ],
+      "terminal_axis_degrees": 91.36
+    },
+    {
+      "id": "c6",
+      "class": "resistor",
+      "score": 0.8891198039054871,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.5384937524795532
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.7366435527801514
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.6023584604263306
+        }
+      },
+      "polygon": [
+        [
+          234.0,
+          64.0
+        ],
+        [
+          248.0,
+          64.0
+        ],
+        [
+          248.0,
+          118.0
+        ],
+        [
+          234.0,
+          118.0
+        ]
+      ],
+      "pins": [
+        "p12",
+        "p13"
+      ],
+      "terminal_axis_degrees": 91.04
+    },
+    {
+      "id": "c7",
+      "class": "resistor",
+      "score": 0.8873369097709656,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.469641774892807
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.738342821598053
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.5809067487716675
+        }
+      },
+      "polygon": [
+        [
+          283.0,
+          58.0
+        ],
+        [
+          297.0,
+          58.0
+        ],
+        [
+          297.0,
+          99.0
+        ],
+        [
+          283.0,
+          99.0
+        ]
+      ],
+      "pins": [
+        "p14",
+        "p15"
+      ],
+      "terminal_axis_degrees": 90.0
+    },
+    {
+      "id": "c8",
+      "class": "resistor",
+      "score": 0.8835936188697815,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.47408586740493774
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.7542111277580261
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.580713152885437
+        }
+      },
+      "polygon": [
+        [
+          136.0,
+          58.0
+        ],
+        [
+          151.0,
+          58.0
+        ],
+        [
+          151.0,
+          99.0
+        ],
+        [
+          136.0,
+          99.0
+        ]
+      ],
+      "pins": [
+        "p16",
+        "p17"
+      ],
+      "terminal_axis_degrees": 90.0
+    },
+    {
+      "id": "c9",
+      "class": "resistor",
+      "score": 0.8775500655174255,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.5093481540679932
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.7467734813690186
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.6174398064613342
+        }
+      },
+      "polygon": [
+        [
+          359.0,
+          152.0
+        ],
+        [
+          373.0,
+          152.0
+        ],
+        [
+          373.0,
+          206.0
+        ],
+        [
+          359.0,
+          206.0
+        ]
+      ],
+      "pins": [
+        "p18",
+        "p19"
+      ],
+      "terminal_axis_degrees": 90.0
+    },
+    {
+      "id": "c10",
+      "class": "capacitor",
+      "score": 0.8615524768829346,
+      "raw_orientation": {
+        "direction": {
+          "label": "down",
+          "score": 0.9995468258857727
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.7263466119766235
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.6390106678009033
+        }
+      },
+      "polygon": [
+        [
+          318.0,
+          99.0
+        ],
+        [
+          329.0,
+          99.0
+        ],
+        [
+          329.0,
+          116.0
+        ],
+        [
+          318.0,
+          116.0
+        ]
+      ],
+      "pins": [
+        "p20",
+        "p21"
+      ],
+      "terminal_axis_degrees": 0.0
+    },
+    {
+      "id": "c11",
+      "class": "capacitor",
+      "score": 0.8594544529914856,
+      "raw_orientation": {
+        "direction": {
+          "label": "down",
+          "score": 0.995092511177063
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.8414257168769836
+        },
+        "marking": {
+          "label": "unspecified",
+          "score": 0.6227878928184509
+        }
+      },
+      "polygon": [
+        [
+          164.0,
+          99.0
+        ],
+        [
+          175.0,
+          99.0
+        ],
+        [
+          175.0,
+          116.0
+        ],
+        [
+          164.0,
+          116.0
+        ]
+      ],
+      "pins": [
+        "p22",
+        "p23"
+      ],
+      "terminal_axis_degrees": 4.76
+    },
+    {
+      "id": "c12",
+      "class": "capacitor",
+      "score": 0.8569843173027039,
+      "raw_orientation": {
+        "direction": {
+          "label": "down",
+          "score": 0.9999372959136963
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.7640964388847351
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.6294439435005188
+        }
+      },
+      "polygon": [
+        [
+          63.0,
+          136.0
+        ],
+        [
+          74.0,
+          136.0
+        ],
+        [
+          74.0,
+          153.0
+        ],
+        [
+          63.0,
+          153.0
+        ]
+      ],
+      "pins": [
+        "p24",
+        "p25"
+      ],
+      "terminal_axis_degrees": 0.0
+    },
+    {
+      "id": "c13",
+      "class": "npn",
+      "score": 0.8557603359222412,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.9999955892562866
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.9996901750564575
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.6305148601531982
+        }
+      },
+      "polygon": [
+        [
+          262.0,
+          124.0
+        ],
+        [
+          304.0,
+          124.0
+        ],
+        [
+          304.0,
+          165.0
+        ],
+        [
+          262.0,
+          165.0
+        ]
+      ],
+      "pins": [
+        "p26",
+        "p27",
+        "p28"
+      ]
+    },
+    {
+      "id": "c14",
+      "class": "capacitor",
+      "score": 0.8496710062026978,
+      "raw_orientation": {
+        "direction": {
+          "label": "down",
+          "score": 0.8914076685905457
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.9885478019714355
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.8160660862922668
+        }
+      },
+      "polygon": [
+        [
+          175.0,
+          210.0
+        ],
+        [
+          192.0,
+          210.0
+        ],
+        [
+          192.0,
+          221.0
+        ],
+        [
+          175.0,
+          221.0
+        ]
+      ],
+      "pins": [
+        "p29",
+        "p30"
+      ],
+      "terminal_axis_degrees": 94.76
+    },
+    {
+      "id": "c15",
+      "class": "capacitor",
+      "score": 0.8467090129852295,
+      "raw_orientation": {
+        "direction": {
+          "label": "up",
+          "score": 0.9374053478240967
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.9831099510192871
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.8446075916290283
+        }
+      },
+      "polygon": [
+        [
+          322.0,
+          210.0
+        ],
+        [
+          339.0,
+          210.0
+        ],
+        [
+          339.0,
+          221.0
+        ],
+        [
+          322.0,
+          221.0
+        ]
+      ],
+      "pins": [
+        "p31",
+        "p32"
+      ],
+      "terminal_axis_degrees": 94.76
+    },
+    {
+      "id": "c16",
+      "class": "npn",
+      "score": 0.8366923332214355,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.9999960660934448
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.870750904083252
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.753284215927124
+        }
+      },
+      "polygon": [
+        [
+          116.0,
+          123.0
+        ],
+        [
+          158.0,
+          123.0
+        ],
+        [
+          158.0,
+          165.0
+        ],
+        [
+          116.0,
+          165.0
+        ]
+      ],
+      "pins": [
+        "p33",
+        "p34",
+        "p35"
+      ]
+    },
+    {
+      "id": "c17",
+      "class": "gnd",
+      "score": 0.8305914402008057,
+      "raw_orientation": {
+        "direction": {
+          "label": "up",
+          "score": 0.9999626874923706
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.7169271111488342
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.6982511878013611
+        }
+      },
+      "polygon": [
+        [
+          202.0,
+          261.0
+        ],
+        [
+          221.0,
+          261.0
+        ],
+        [
+          221.0,
+          271.0
+        ],
+        [
+          202.0,
+          271.0
+        ]
+      ],
+      "pins": [
+        "p36"
+      ]
+    },
+    {
+      "id": "c19",
+      "class": "port",
+      "score": 0.7221734523773193,
+      "raw_orientation": {
+        "direction": {
+          "label": "down",
+          "score": 0.9934024214744568
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.7049591541290283
+        },
+        "marking": {
+          "label": "unspecified",
+          "score": 0.7198817133903503
+        }
+      },
+      "polygon": [
+        [
+          186.0,
+          6.0
+        ],
+        [
+          195.0,
+          6.0
+        ],
+        [
+          195.0,
+          15.0
+        ],
+        [
+          186.0,
+          15.0
+        ]
+      ],
+      "pins": [
+        "p37"
+      ]
+    },
+    {
+      "id": "c20",
+      "class": "port",
+      "score": 0.6526088714599609,
+      "raw_orientation": {
+        "direction": {
+          "label": "left",
+          "score": 0.8916108012199402
+        },
+        "mirror": {
+          "label": "normal",
+          "score": 0.6085746884346008
+        },
+        "marking": {
+          "label": "marked",
+          "score": 0.6112497448921204
+        }
+      },
+      "measurement": "Vout",
+      "rejected_gap_detection": {
+        "id": "c18",
+        "score": 0.7468804121017456,
+        "label": "switch"
+      },
+      "polygon": [
+        [
+          387.0,
+          248.0
+        ],
+        [
+          395.0,
+          248.0
+        ],
+        [
+          395.0,
+          256.0
+        ],
+        [
+          387.0,
+          256.0
+        ]
+      ],
+      "pins": [
+        "p38",
+        "p39"
+      ]
+    },
+    {
+      "id": "c21",
+      "class": "port",
+      "score": 0.30099624395370483,
+      "raw_orientation": {
+        "direction": {
+          "label": "down",
+          "score": 0.9874225854873657
+        },
+        "mirror": {
+          "label": "mirrored",
+          "score": 0.6717072129249573
+        },
+        "marking": {
+          "label": "unspecified",
+          "score": 0.5059807896614075
+        }
+      },
+      "measurement": "Vout",
+      "rejected_gap_detection": {
+        "id": "c18",
+        "score": 0.7468804121017456,
+        "label": "switch"
+      },
+      "polygon": [
+        [
+          387.0,
+          103.0
+        ],
+        [
+          395.0,
+          103.0
+        ],
+        [
+          395.0,
+          111.0
+        ],
+        [
+          387.0,
+          111.0
+        ]
+      ],
+      "pins": [
+        "p40",
+        "p41"
+      ]
+    }
+  ],
+  "pins": [
+    {
+      "id": "p0",
+      "component": "c0",
+      "point": [
+        94.0,
+        64.0
+      ],
+      "contact_width": 1,
+      "group": 2,
+      "attached": true
+    },
+    {
+      "id": "p1",
+      "component": "c0",
+      "point": [
+        94.0,
+        118.0
+      ],
+      "contact_width": 1,
+      "group": 13,
+      "attached": true
+    },
+    {
+      "id": "p2",
+      "component": "c1",
+      "point": [
+        291.0,
+        198.0
+      ],
+      "contact_width": 2,
+      "group": 14,
+      "attached": true
+    },
+    {
+      "id": "p3",
+      "component": "c1",
+      "point": [
+        290.0,
+        240.0
+      ],
+      "contact_width": 2,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p4",
+      "component": "c2",
+      "point": [
+        94.0,
+        170.0
+      ],
+      "contact_width": 1,
+      "group": 13,
+      "attached": true
+    },
+    {
+      "id": "p5",
+      "component": "c2",
+      "point": [
+        94.0,
+        225.0
+      ],
+      "contact_width": 1,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p6",
+      "component": "c3",
+      "point": [
+        241.0,
+        170.0
+      ],
+      "contact_width": 2,
+      "group": 6,
+      "attached": true
+    },
+    {
+      "id": "p7",
+      "component": "c3",
+      "point": [
+        240.0,
+        225.0
+      ],
+      "contact_width": 2,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p8",
+      "component": "c4",
+      "point": [
+        23.0,
+        187.0
+      ],
+      "contact_width": 2,
+      "group": 4,
+      "attached": true
+    },
+    {
+      "id": "p9",
+      "component": "c4",
+      "point": [
+        22.0,
+        207.0
+      ],
+      "contact_width": 2,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p10",
+      "component": "c5",
+      "point": [
+        144.0,
+        198.0
+      ],
+      "contact_width": 1,
+      "group": 10,
+      "attached": true
+    },
+    {
+      "id": "p11",
+      "component": "c5",
+      "point": [
+        143.0,
+        240.0
+      ],
+      "contact_width": 2,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p12",
+      "component": "c6",
+      "point": [
+        241.0,
+        63.0
+      ],
+      "contact_width": 2,
+      "group": 2,
+      "attached": true
+    },
+    {
+      "id": "p13",
+      "component": "c6",
+      "point": [
+        240.0,
+        118.0
+      ],
+      "contact_width": 2,
+      "group": 6,
+      "attached": true
+    },
+    {
+      "id": "p14",
+      "component": "c7",
+      "point": [
+        290.0,
+        57.0
+      ],
+      "contact_width": 1,
+      "group": 2,
+      "attached": true
+    },
+    {
+      "id": "p15",
+      "component": "c7",
+      "point": [
+        290.0,
+        99.0
+      ],
+      "contact_width": 1,
+      "group": 12,
+      "attached": true
+    },
+    {
+      "id": "p16",
+      "component": "c8",
+      "point": [
+        143.0,
+        57.0
+      ],
+      "contact_width": 1,
+      "group": 2,
+      "attached": true
+    },
+    {
+      "id": "p17",
+      "component": "c8",
+      "point": [
+        143.0,
+        99.0
+      ],
+      "contact_width": 2,
+      "group": 7,
+      "attached": true
+    },
+    {
+      "id": "p18",
+      "component": "c9",
+      "point": [
+        365.0,
+        151.0
+      ],
+      "contact_width": 1,
+      "group": 11,
+      "attached": true
+    },
+    {
+      "id": "p19",
+      "component": "c9",
+      "point": [
+        365.0,
+        206.0
+      ],
+      "contact_width": 2,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p20",
+      "component": "c10",
+      "point": [
+        329.0,
+        107.0
+      ],
+      "contact_width": 1,
+      "group": 11,
+      "attached": true
+    },
+    {
+      "id": "p21",
+      "component": "c10",
+      "point": [
+        317.0,
+        107.0
+      ],
+      "contact_width": 1,
+      "group": 12,
+      "attached": true
+    },
+    {
+      "id": "p22",
+      "component": "c11",
+      "point": [
+        175.0,
+        108.0
+      ],
+      "contact_width": 2,
+      "group": 5,
+      "attached": true
+    },
+    {
+      "id": "p23",
+      "component": "c11",
+      "point": [
+        163.0,
+        107.0
+      ],
+      "contact_width": 2,
+      "group": 7,
+      "attached": true
+    },
+    {
+      "id": "p24",
+      "component": "c12",
+      "point": [
+        74.0,
+        144.0
+      ],
+      "contact_width": 1,
+      "group": 13,
+      "attached": true
+    },
+    {
+      "id": "p25",
+      "component": "c12",
+      "point": [
+        62.0,
+        144.0
+      ],
+      "contact_width": 1,
+      "group": 4,
+      "attached": true
+    },
+    {
+      "id": "p26",
+      "component": "c13",
+      "point": [
+        290.0,
+        123.0
+      ],
+      "contact_width": 2,
+      "group": 12,
+      "attached": true
+    },
+    {
+      "id": "p27",
+      "component": "c13",
+      "point": [
+        290.0,
+        165.0
+      ],
+      "contact_width": 2,
+      "group": 14,
+      "attached": true
+    },
+    {
+      "id": "p28",
+      "component": "c13",
+      "point": [
+        261.0,
+        144.0
+      ],
+      "contact_width": 1,
+      "group": 5,
+      "attached": true
+    },
+    {
+      "id": "p29",
+      "component": "c14",
+      "point": [
+        184.0,
+        209.0
+      ],
+      "contact_width": 2,
+      "group": 10,
+      "attached": true
+    },
+    {
+      "id": "p30",
+      "component": "c14",
+      "point": [
+        183.0,
+        221.0
+      ],
+      "contact_width": 2,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p31",
+      "component": "c15",
+      "point": [
+        331.0,
+        209.0
+      ],
+      "contact_width": 2,
+      "group": 14,
+      "attached": true
+    },
+    {
+      "id": "p32",
+      "component": "c15",
+      "point": [
+        330.0,
+        221.0
+      ],
+      "contact_width": 2,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p33",
+      "component": "c16",
+      "point": [
+        143.0,
+        122.0
+      ],
+      "contact_width": 1,
+      "group": 7,
+      "attached": true
+    },
+    {
+      "id": "p34",
+      "component": "c16",
+      "point": [
+        144.0,
+        165.0
+      ],
+      "contact_width": 1,
+      "group": 10,
+      "attached": true
+    },
+    {
+      "id": "p35",
+      "component": "c16",
+      "point": [
+        115.0,
+        144.0
+      ],
+      "contact_width": 1,
+      "group": 13,
+      "attached": true
+    },
+    {
+      "id": "p36",
+      "component": "c17",
+      "point": [
+        211.0,
+        260.0
+      ],
+      "contact_width": 1,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p37",
+      "component": "c19",
+      "point": [
+        190.0,
+        15.0
+      ],
+      "contact_width": 1,
+      "group": 2,
+      "attached": true
+    },
+    {
+      "id": "p38",
+      "component": "c20",
+      "point": [
+        391.0,
+        247.0
+      ],
+      "contact_width": 2,
+      "group": 20,
+      "attached": true
+    },
+    {
+      "id": "p39",
+      "component": "c20",
+      "point": [
+        386.0,
+        251.0
+      ],
+      "contact_width": 2,
+      "group": 0,
+      "attached": true
+    },
+    {
+      "id": "p40",
+      "component": "c21",
+      "point": [
+        390.0,
+        111.0
+      ],
+      "contact_width": 2,
+      "group": 19,
+      "attached": true
+    },
+    {
+      "id": "p41",
+      "component": "c21",
+      "point": [
+        386.0,
+        106.0
+      ],
+      "contact_width": 2,
+      "group": 11,
+      "attached": true
+    }
+  ],
+  "paths": [
+    {
+      "id": 0,
+      "nodes": [
+        0,
+        10
+      ],
+      "points": [
+        [
+          241.0,
+          251.0
+        ],
+        [
+          240.0,
+          251.0
+        ],
+        [
+          239.0,
+          251.0
+        ],
+        [
+          238.0,
+          251.0
+        ],
+        [
+          237.0,
+          251.0
+        ],
+        [
+          236.0,
+          251.0
+        ],
+        [
+          235.0,
+          251.0
+        ],
+        [
+          234.0,
+          251.0
+        ],
+        [
+          233.0,
+          251.0
+        ],
+        [
+          232.0,
+          251.0
+        ],
+        [
+          231.0,
+          251.0
+        ],
+        [
+          230.0,
+          251.0
+        ],
+        [
+          229.0,
+          251.0
+        ],
+        [
+          228.0,
+          251.0
+        ],
+        [
+          227.0,
+          251.0
+        ],
+        [
+          226.0,
+          251.0
+        ],
+        [
+          225.0,
+          251.0
+        ],
+        [
+          224.0,
+          251.0
+        ],
+        [
+          223.0,
+          251.0
+        ],
+        [
+          222.0,
+          251.0
+        ],
+        [
+          221.0,
+          251.0
+        ],
+        [
+          220.0,
+          251.0
+        ],
+        [
+          219.0,
+          251.0
+        ],
+        [
+          218.0,
+          251.0
+        ],
+        [
+          217.0,
+          251.0
+        ],
+        [
+          216.0,
+          251.0
+        ],
+        [
+          215.0,
+          251.0
+        ],
+        [
+          214.0,
+          251.0
+        ],
+        [
+          213.0,
+          251.0
+        ],
+        [
+          212.0,
+          251.0
+        ],
+        [
+          211.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 1,
+      "nodes": [
+        0,
+        52
+      ],
+      "points": [
+        [
+          241.0,
+          251.0
+        ],
+        [
+          241.0,
+          250.0
+        ],
+        [
+          241.0,
+          249.0
+        ],
+        [
+          241.0,
+          248.0
+        ],
+        [
+          241.0,
+          247.0
+        ],
+        [
+          240.0,
+          246.0
+        ],
+        [
+          240.0,
+          245.0
+        ],
+        [
+          240.0,
+          244.0
+        ],
+        [
+          240.0,
+          243.0
+        ],
+        [
+          240.0,
+          242.0
+        ],
+        [
+          240.0,
+          241.0
+        ],
+        [
+          240.0,
+          240.0
+        ],
+        [
+          240.0,
+          239.0
+        ],
+        [
+          240.0,
+          238.0
+        ],
+        [
+          240.0,
+          237.0
+        ],
+        [
+          240.0,
+          236.0
+        ],
+        [
+          240.0,
+          235.0
+        ],
+        [
+          240.0,
+          234.0
+        ],
+        [
+          240.0,
+          233.0
+        ],
+        [
+          240.0,
+          232.0
+        ],
+        [
+          240.0,
+          231.0
+        ],
+        [
+          240.0,
+          230.0
+        ],
+        [
+          240.0,
+          229.0
+        ],
+        [
+          240.0,
+          228.0
+        ],
+        [
+          240.0,
+          227.0
+        ],
+        [
+          240.0,
+          226.0
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "nodes": [
+        0,
+        14
+      ],
+      "points": [
+        [
+          241.0,
+          251.0
+        ],
+        [
+          242.0,
+          251.0
+        ],
+        [
+          243.0,
+          251.0
+        ],
+        [
+          244.0,
+          251.0
+        ],
+        [
+          245.0,
+          251.0
+        ],
+        [
+          246.0,
+          251.0
+        ],
+        [
+          247.0,
+          251.0
+        ],
+        [
+          248.0,
+          251.0
+        ],
+        [
+          249.0,
+          251.0
+        ],
+        [
+          250.0,
+          251.0
+        ],
+        [
+          251.0,
+          251.0
+        ],
+        [
+          252.0,
+          251.0
+        ],
+        [
+          253.0,
+          251.0
+        ],
+        [
+          254.0,
+          251.0
+        ],
+        [
+          255.0,
+          251.0
+        ],
+        [
+          256.0,
+          251.0
+        ],
+        [
+          257.0,
+          251.0
+        ],
+        [
+          258.0,
+          251.0
+        ],
+        [
+          259.0,
+          251.0
+        ],
+        [
+          260.0,
+          251.0
+        ],
+        [
+          261.0,
+          251.0
+        ],
+        [
+          262.0,
+          251.0
+        ],
+        [
+          263.0,
+          251.0
+        ],
+        [
+          264.0,
+          251.0
+        ],
+        [
+          265.0,
+          251.0
+        ],
+        [
+          266.0,
+          251.0
+        ],
+        [
+          267.0,
+          251.0
+        ],
+        [
+          268.0,
+          251.0
+        ],
+        [
+          269.0,
+          251.0
+        ],
+        [
+          270.0,
+          251.0
+        ],
+        [
+          271.0,
+          251.0
+        ],
+        [
+          272.0,
+          251.0
+        ],
+        [
+          273.0,
+          251.0
+        ],
+        [
+          274.0,
+          251.0
+        ],
+        [
+          275.0,
+          251.0
+        ],
+        [
+          276.0,
+          251.0
+        ],
+        [
+          277.0,
+          251.0
+        ],
+        [
+          278.0,
+          251.0
+        ],
+        [
+          279.0,
+          251.0
+        ],
+        [
+          280.0,
+          251.0
+        ],
+        [
+          281.0,
+          251.0
+        ],
+        [
+          282.0,
+          251.0
+        ],
+        [
+          283.0,
+          251.0
+        ],
+        [
+          284.0,
+          251.0
+        ],
+        [
+          285.0,
+          251.0
+        ],
+        [
+          286.0,
+          251.0
+        ],
+        [
+          287.0,
+          251.0
+        ],
+        [
+          288.0,
+          251.0
+        ],
+        [
+          289.0,
+          251.0
+        ],
+        [
+          290.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "nodes": [
+        1,
+        1
+      ],
+      "points": [
+        [
+          24.0,
+          250.0
+        ],
+        [
+          23.0,
+          249.0
+        ],
+        [
+          22.0,
+          249.0
+        ],
+        [
+          21.0,
+          250.0
+        ],
+        [
+          21.0,
+          251.0
+        ],
+        [
+          21.0,
+          252.0
+        ],
+        [
+          22.0,
+          253.0
+        ],
+        [
+          23.0,
+          253.0
+        ],
+        [
+          24.0,
+          253.0
+        ],
+        [
+          25.0,
+          252.0
+        ],
+        [
+          25.0,
+          251.0
+        ],
+        [
+          24.0,
+          250.0
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "nodes": [
+        1,
+        26
+      ],
+      "points": [
+        [
+          24.0,
+          250.0
+        ],
+        [
+          23.0,
+          249.0
+        ],
+        [
+          22.0,
+          249.0
+        ],
+        [
+          22.0,
+          248.0
+        ],
+        [
+          22.0,
+          247.0
+        ],
+        [
+          22.0,
+          246.0
+        ],
+        [
+          22.0,
+          245.0
+        ],
+        [
+          22.0,
+          244.0
+        ],
+        [
+          22.0,
+          243.0
+        ],
+        [
+          22.0,
+          242.0
+        ],
+        [
+          22.0,
+          241.0
+        ],
+        [
+          22.0,
+          240.0
+        ],
+        [
+          22.0,
+          239.0
+        ],
+        [
+          22.0,
+          238.0
+        ],
+        [
+          22.0,
+          237.0
+        ],
+        [
+          22.0,
+          236.0
+        ],
+        [
+          22.0,
+          235.0
+        ],
+        [
+          22.0,
+          234.0
+        ],
+        [
+          22.0,
+          233.0
+        ],
+        [
+          22.0,
+          232.0
+        ],
+        [
+          22.0,
+          231.0
+        ],
+        [
+          22.0,
+          230.0
+        ],
+        [
+          22.0,
+          229.0
+        ],
+        [
+          22.0,
+          228.0
+        ],
+        [
+          22.0,
+          227.0
+        ],
+        [
+          22.0,
+          226.0
+        ],
+        [
+          22.0,
+          225.0
+        ],
+        [
+          22.0,
+          224.0
+        ],
+        [
+          22.0,
+          223.0
+        ],
+        [
+          22.0,
+          222.0
+        ],
+        [
+          22.0,
+          221.0
+        ],
+        [
+          22.0,
+          220.0
+        ],
+        [
+          22.0,
+          219.0
+        ],
+        [
+          22.0,
+          218.0
+        ],
+        [
+          22.0,
+          217.0
+        ],
+        [
+          22.0,
+          216.0
+        ],
+        [
+          22.0,
+          215.0
+        ],
+        [
+          22.0,
+          214.0
+        ],
+        [
+          22.0,
+          213.0
+        ],
+        [
+          22.0,
+          212.0
+        ],
+        [
+          22.0,
+          211.0
+        ],
+        [
+          22.0,
+          210.0
+        ],
+        [
+          22.0,
+          209.0
+        ],
+        [
+          22.0,
+          208.0
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "nodes": [
+        1,
+        16
+      ],
+      "points": [
+        [
+          24.0,
+          250.0
+        ],
+        [
+          25.0,
+          251.0
+        ],
+        [
+          26.0,
+          251.0
+        ],
+        [
+          27.0,
+          251.0
+        ],
+        [
+          28.0,
+          251.0
+        ],
+        [
+          29.0,
+          251.0
+        ],
+        [
+          30.0,
+          251.0
+        ],
+        [
+          31.0,
+          251.0
+        ],
+        [
+          32.0,
+          251.0
+        ],
+        [
+          33.0,
+          251.0
+        ],
+        [
+          34.0,
+          251.0
+        ],
+        [
+          35.0,
+          251.0
+        ],
+        [
+          36.0,
+          251.0
+        ],
+        [
+          37.0,
+          251.0
+        ],
+        [
+          38.0,
+          251.0
+        ],
+        [
+          39.0,
+          251.0
+        ],
+        [
+          40.0,
+          251.0
+        ],
+        [
+          41.0,
+          251.0
+        ],
+        [
+          42.0,
+          251.0
+        ],
+        [
+          43.0,
+          251.0
+        ],
+        [
+          44.0,
+          251.0
+        ],
+        [
+          45.0,
+          251.0
+        ],
+        [
+          46.0,
+          251.0
+        ],
+        [
+          47.0,
+          251.0
+        ],
+        [
+          48.0,
+          251.0
+        ],
+        [
+          49.0,
+          251.0
+        ],
+        [
+          50.0,
+          251.0
+        ],
+        [
+          51.0,
+          251.0
+        ],
+        [
+          52.0,
+          251.0
+        ],
+        [
+          53.0,
+          251.0
+        ],
+        [
+          54.0,
+          251.0
+        ],
+        [
+          55.0,
+          251.0
+        ],
+        [
+          56.0,
+          251.0
+        ],
+        [
+          57.0,
+          251.0
+        ],
+        [
+          58.0,
+          251.0
+        ],
+        [
+          59.0,
+          251.0
+        ],
+        [
+          60.0,
+          251.0
+        ],
+        [
+          61.0,
+          251.0
+        ],
+        [
+          62.0,
+          251.0
+        ],
+        [
+          63.0,
+          251.0
+        ],
+        [
+          64.0,
+          251.0
+        ],
+        [
+          65.0,
+          251.0
+        ],
+        [
+          66.0,
+          251.0
+        ],
+        [
+          67.0,
+          251.0
+        ],
+        [
+          68.0,
+          251.0
+        ],
+        [
+          69.0,
+          251.0
+        ],
+        [
+          70.0,
+          251.0
+        ],
+        [
+          71.0,
+          251.0
+        ],
+        [
+          72.0,
+          251.0
+        ],
+        [
+          73.0,
+          251.0
+        ],
+        [
+          74.0,
+          251.0
+        ],
+        [
+          75.0,
+          251.0
+        ],
+        [
+          76.0,
+          251.0
+        ],
+        [
+          77.0,
+          251.0
+        ],
+        [
+          78.0,
+          251.0
+        ],
+        [
+          79.0,
+          251.0
+        ],
+        [
+          80.0,
+          251.0
+        ],
+        [
+          81.0,
+          251.0
+        ],
+        [
+          82.0,
+          251.0
+        ],
+        [
+          83.0,
+          251.0
+        ],
+        [
+          84.0,
+          251.0
+        ],
+        [
+          85.0,
+          251.0
+        ],
+        [
+          86.0,
+          251.0
+        ],
+        [
+          87.0,
+          251.0
+        ],
+        [
+          88.0,
+          251.0
+        ],
+        [
+          89.0,
+          251.0
+        ],
+        [
+          90.0,
+          251.0
+        ],
+        [
+          91.0,
+          251.0
+        ],
+        [
+          92.0,
+          251.0
+        ],
+        [
+          93.0,
+          251.0
+        ],
+        [
+          94.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "nodes": [
+        2,
+        3
+      ],
+      "points": [
+        [
+          241.0,
+          37.0
+        ],
+        [
+          240.0,
+          37.0
+        ],
+        [
+          239.0,
+          37.0
+        ],
+        [
+          238.0,
+          37.0
+        ],
+        [
+          237.0,
+          37.0
+        ],
+        [
+          236.0,
+          37.0
+        ],
+        [
+          235.0,
+          37.0
+        ],
+        [
+          234.0,
+          37.0
+        ],
+        [
+          233.0,
+          37.0
+        ],
+        [
+          232.0,
+          37.0
+        ],
+        [
+          231.0,
+          37.0
+        ],
+        [
+          230.0,
+          37.0
+        ],
+        [
+          229.0,
+          37.0
+        ],
+        [
+          228.0,
+          37.0
+        ],
+        [
+          227.0,
+          37.0
+        ],
+        [
+          226.0,
+          37.0
+        ],
+        [
+          225.0,
+          37.0
+        ],
+        [
+          224.0,
+          37.0
+        ],
+        [
+          223.0,
+          37.0
+        ],
+        [
+          222.0,
+          37.0
+        ],
+        [
+          221.0,
+          37.0
+        ],
+        [
+          220.0,
+          37.0
+        ],
+        [
+          219.0,
+          37.0
+        ],
+        [
+          218.0,
+          37.0
+        ],
+        [
+          217.0,
+          37.0
+        ],
+        [
+          216.0,
+          37.0
+        ],
+        [
+          215.0,
+          37.0
+        ],
+        [
+          214.0,
+          37.0
+        ],
+        [
+          213.0,
+          37.0
+        ],
+        [
+          212.0,
+          37.0
+        ],
+        [
+          211.0,
+          37.0
+        ],
+        [
+          210.0,
+          37.0
+        ],
+        [
+          209.0,
+          37.0
+        ],
+        [
+          208.0,
+          37.0
+        ],
+        [
+          207.0,
+          37.0
+        ],
+        [
+          206.0,
+          37.0
+        ],
+        [
+          205.0,
+          37.0
+        ],
+        [
+          204.0,
+          37.0
+        ],
+        [
+          203.0,
+          37.0
+        ],
+        [
+          202.0,
+          37.0
+        ],
+        [
+          201.0,
+          37.0
+        ],
+        [
+          200.0,
+          37.0
+        ],
+        [
+          199.0,
+          37.0
+        ],
+        [
+          198.0,
+          37.0
+        ],
+        [
+          197.0,
+          37.0
+        ],
+        [
+          196.0,
+          37.0
+        ],
+        [
+          195.0,
+          37.0
+        ],
+        [
+          194.0,
+          37.0
+        ],
+        [
+          193.0,
+          37.0
+        ],
+        [
+          192.0,
+          37.0
+        ],
+        [
+          191.0,
+          37.0
+        ],
+        [
+          190.0,
+          37.0
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "nodes": [
+        2,
+        49
+      ],
+      "points": [
+        [
+          241.0,
+          37.0
+        ],
+        [
+          241.0,
+          38.0
+        ],
+        [
+          241.0,
+          39.0
+        ],
+        [
+          241.0,
+          40.0
+        ],
+        [
+          241.0,
+          41.0
+        ],
+        [
+          240.0,
+          42.0
+        ],
+        [
+          240.0,
+          43.0
+        ],
+        [
+          240.0,
+          44.0
+        ],
+        [
+          240.0,
+          45.0
+        ],
+        [
+          240.0,
+          46.0
+        ],
+        [
+          240.0,
+          47.0
+        ],
+        [
+          240.0,
+          48.0
+        ],
+        [
+          240.0,
+          49.0
+        ],
+        [
+          240.0,
+          50.0
+        ],
+        [
+          240.0,
+          51.0
+        ],
+        [
+          240.0,
+          52.0
+        ],
+        [
+          240.0,
+          53.0
+        ],
+        [
+          240.0,
+          54.0
+        ],
+        [
+          240.0,
+          55.0
+        ],
+        [
+          240.0,
+          56.0
+        ],
+        [
+          240.0,
+          57.0
+        ],
+        [
+          240.0,
+          58.0
+        ],
+        [
+          240.0,
+          59.0
+        ],
+        [
+          240.0,
+          60.0
+        ],
+        [
+          240.0,
+          61.0
+        ],
+        [
+          240.0,
+          62.0
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "nodes": [
+        2,
+        55
+      ],
+      "points": [
+        [
+          241.0,
+          37.0
+        ],
+        [
+          242.0,
+          36.0
+        ],
+        [
+          243.0,
+          36.0
+        ],
+        [
+          244.0,
+          36.0
+        ],
+        [
+          245.0,
+          36.0
+        ],
+        [
+          246.0,
+          36.0
+        ],
+        [
+          247.0,
+          36.0
+        ],
+        [
+          248.0,
+          36.0
+        ],
+        [
+          249.0,
+          36.0
+        ],
+        [
+          250.0,
+          36.0
+        ],
+        [
+          251.0,
+          36.0
+        ],
+        [
+          252.0,
+          36.0
+        ],
+        [
+          253.0,
+          36.0
+        ],
+        [
+          254.0,
+          36.0
+        ],
+        [
+          255.0,
+          36.0
+        ],
+        [
+          256.0,
+          36.0
+        ],
+        [
+          257.0,
+          36.0
+        ],
+        [
+          258.0,
+          36.0
+        ],
+        [
+          259.0,
+          36.0
+        ],
+        [
+          260.0,
+          36.0
+        ],
+        [
+          261.0,
+          36.0
+        ],
+        [
+          262.0,
+          36.0
+        ],
+        [
+          263.0,
+          37.0
+        ],
+        [
+          264.0,
+          37.0
+        ],
+        [
+          265.0,
+          37.0
+        ],
+        [
+          266.0,
+          37.0
+        ],
+        [
+          267.0,
+          37.0
+        ],
+        [
+          268.0,
+          37.0
+        ],
+        [
+          269.0,
+          36.0
+        ],
+        [
+          270.0,
+          36.0
+        ],
+        [
+          271.0,
+          36.0
+        ],
+        [
+          272.0,
+          36.0
+        ],
+        [
+          273.0,
+          37.0
+        ],
+        [
+          274.0,
+          37.0
+        ],
+        [
+          275.0,
+          37.0
+        ],
+        [
+          276.0,
+          37.0
+        ],
+        [
+          277.0,
+          37.0
+        ],
+        [
+          278.0,
+          37.0
+        ],
+        [
+          279.0,
+          37.0
+        ],
+        [
+          280.0,
+          36.0
+        ],
+        [
+          281.0,
+          36.0
+        ],
+        [
+          282.0,
+          36.0
+        ],
+        [
+          283.0,
+          36.0
+        ],
+        [
+          284.0,
+          36.0
+        ],
+        [
+          285.0,
+          36.0
+        ],
+        [
+          286.0,
+          36.0
+        ],
+        [
+          287.0,
+          36.0
+        ],
+        [
+          288.0,
+          36.0
+        ],
+        [
+          289.0,
+          36.0
+        ],
+        [
+          290.0,
+          37.0
+        ],
+        [
+          290.0,
+          38.0
+        ],
+        [
+          290.0,
+          39.0
+        ],
+        [
+          290.0,
+          40.0
+        ],
+        [
+          290.0,
+          41.0
+        ],
+        [
+          290.0,
+          42.0
+        ],
+        [
+          290.0,
+          43.0
+        ],
+        [
+          290.0,
+          44.0
+        ],
+        [
+          290.0,
+          45.0
+        ],
+        [
+          290.0,
+          46.0
+        ],
+        [
+          290.0,
+          47.0
+        ],
+        [
+          290.0,
+          48.0
+        ],
+        [
+          290.0,
+          49.0
+        ],
+        [
+          290.0,
+          50.0
+        ],
+        [
+          290.0,
+          51.0
+        ],
+        [
+          290.0,
+          52.0
+        ],
+        [
+          290.0,
+          53.0
+        ],
+        [
+          290.0,
+          54.0
+        ],
+        [
+          290.0,
+          55.0
+        ],
+        [
+          290.0,
+          56.0
+        ],
+        [
+          290.0,
+          57.0
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "nodes": [
+        3,
+        8
+      ],
+      "points": [
+        [
+          190.0,
+          37.0
+        ],
+        [
+          189.0,
+          37.0
+        ],
+        [
+          188.0,
+          37.0
+        ],
+        [
+          187.0,
+          37.0
+        ],
+        [
+          186.0,
+          37.0
+        ],
+        [
+          185.0,
+          37.0
+        ],
+        [
+          184.0,
+          37.0
+        ],
+        [
+          183.0,
+          37.0
+        ],
+        [
+          182.0,
+          37.0
+        ],
+        [
+          181.0,
+          37.0
+        ],
+        [
+          180.0,
+          37.0
+        ],
+        [
+          179.0,
+          37.0
+        ],
+        [
+          178.0,
+          37.0
+        ],
+        [
+          177.0,
+          37.0
+        ],
+        [
+          176.0,
+          37.0
+        ],
+        [
+          175.0,
+          37.0
+        ],
+        [
+          174.0,
+          37.0
+        ],
+        [
+          173.0,
+          37.0
+        ],
+        [
+          172.0,
+          37.0
+        ],
+        [
+          171.0,
+          37.0
+        ],
+        [
+          170.0,
+          37.0
+        ],
+        [
+          169.0,
+          37.0
+        ],
+        [
+          168.0,
+          37.0
+        ],
+        [
+          167.0,
+          37.0
+        ],
+        [
+          166.0,
+          37.0
+        ],
+        [
+          165.0,
+          37.0
+        ],
+        [
+          164.0,
+          37.0
+        ],
+        [
+          163.0,
+          37.0
+        ],
+        [
+          162.0,
+          37.0
+        ],
+        [
+          161.0,
+          37.0
+        ],
+        [
+          160.0,
+          37.0
+        ],
+        [
+          159.0,
+          37.0
+        ],
+        [
+          158.0,
+          37.0
+        ],
+        [
+          157.0,
+          37.0
+        ],
+        [
+          156.0,
+          37.0
+        ],
+        [
+          155.0,
+          37.0
+        ],
+        [
+          154.0,
+          37.0
+        ],
+        [
+          153.0,
+          37.0
+        ],
+        [
+          152.0,
+          37.0
+        ],
+        [
+          151.0,
+          37.0
+        ],
+        [
+          150.0,
+          37.0
+        ],
+        [
+          149.0,
+          37.0
+        ],
+        [
+          148.0,
+          37.0
+        ],
+        [
+          147.0,
+          37.0
+        ],
+        [
+          146.0,
+          37.0
+        ],
+        [
+          145.0,
+          37.0
+        ],
+        [
+          144.0,
+          37.0
+        ],
+        [
+          143.0,
+          37.0
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "nodes": [
+        3,
+        47
+      ],
+      "points": [
+        [
+          190.0,
+          37.0
+        ],
+        [
+          190.0,
+          36.0
+        ],
+        [
+          190.0,
+          35.0
+        ],
+        [
+          190.0,
+          34.0
+        ],
+        [
+          190.0,
+          33.0
+        ],
+        [
+          190.0,
+          32.0
+        ],
+        [
+          190.0,
+          31.0
+        ],
+        [
+          190.0,
+          30.0
+        ],
+        [
+          190.0,
+          29.0
+        ],
+        [
+          190.0,
+          28.0
+        ],
+        [
+          190.0,
+          27.0
+        ],
+        [
+          190.0,
+          26.0
+        ],
+        [
+          190.0,
+          25.0
+        ],
+        [
+          190.0,
+          24.0
+        ],
+        [
+          190.0,
+          23.0
+        ],
+        [
+          190.0,
+          22.0
+        ],
+        [
+          190.0,
+          21.0
+        ],
+        [
+          190.0,
+          20.0
+        ],
+        [
+          190.0,
+          19.0
+        ],
+        [
+          190.0,
+          18.0
+        ],
+        [
+          190.0,
+          17.0
+        ],
+        [
+          190.0,
+          16.0
+        ],
+        [
+          190.0,
+          15.0
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "nodes": [
+        4,
+        6
+      ],
+      "points": [
+        [
+          183.0,
+          251.0
+        ],
+        [
+          182.0,
+          251.0
+        ],
+        [
+          181.0,
+          251.0
+        ],
+        [
+          180.0,
+          251.0
+        ],
+        [
+          179.0,
+          251.0
+        ],
+        [
+          178.0,
+          251.0
+        ],
+        [
+          177.0,
+          251.0
+        ],
+        [
+          176.0,
+          251.0
+        ],
+        [
+          175.0,
+          251.0
+        ],
+        [
+          174.0,
+          251.0
+        ],
+        [
+          173.0,
+          251.0
+        ],
+        [
+          172.0,
+          251.0
+        ],
+        [
+          171.0,
+          251.0
+        ],
+        [
+          170.0,
+          251.0
+        ],
+        [
+          169.0,
+          251.0
+        ],
+        [
+          168.0,
+          251.0
+        ],
+        [
+          167.0,
+          251.0
+        ],
+        [
+          166.0,
+          251.0
+        ],
+        [
+          165.0,
+          251.0
+        ],
+        [
+          164.0,
+          251.0
+        ],
+        [
+          163.0,
+          251.0
+        ],
+        [
+          162.0,
+          251.0
+        ],
+        [
+          161.0,
+          251.0
+        ],
+        [
+          160.0,
+          251.0
+        ],
+        [
+          159.0,
+          251.0
+        ],
+        [
+          158.0,
+          251.0
+        ],
+        [
+          157.0,
+          251.0
+        ],
+        [
+          156.0,
+          251.0
+        ],
+        [
+          155.0,
+          251.0
+        ],
+        [
+          154.0,
+          251.0
+        ],
+        [
+          153.0,
+          251.0
+        ],
+        [
+          152.0,
+          251.0
+        ],
+        [
+          151.0,
+          251.0
+        ],
+        [
+          150.0,
+          251.0
+        ],
+        [
+          149.0,
+          251.0
+        ],
+        [
+          148.0,
+          251.0
+        ],
+        [
+          147.0,
+          251.0
+        ],
+        [
+          146.0,
+          251.0
+        ],
+        [
+          145.0,
+          251.0
+        ],
+        [
+          144.0,
+          251.0
+        ],
+        [
+          143.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "nodes": [
+        4,
+        46
+      ],
+      "points": [
+        [
+          183.0,
+          251.0
+        ],
+        [
+          183.0,
+          250.0
+        ],
+        [
+          183.0,
+          249.0
+        ],
+        [
+          183.0,
+          248.0
+        ],
+        [
+          183.0,
+          247.0
+        ],
+        [
+          183.0,
+          246.0
+        ],
+        [
+          183.0,
+          245.0
+        ],
+        [
+          183.0,
+          244.0
+        ],
+        [
+          183.0,
+          243.0
+        ],
+        [
+          183.0,
+          242.0
+        ],
+        [
+          183.0,
+          241.0
+        ],
+        [
+          183.0,
+          240.0
+        ],
+        [
+          183.0,
+          239.0
+        ],
+        [
+          183.0,
+          238.0
+        ],
+        [
+          183.0,
+          237.0
+        ],
+        [
+          183.0,
+          236.0
+        ],
+        [
+          183.0,
+          235.0
+        ],
+        [
+          183.0,
+          234.0
+        ],
+        [
+          183.0,
+          233.0
+        ],
+        [
+          183.0,
+          232.0
+        ],
+        [
+          183.0,
+          231.0
+        ],
+        [
+          183.0,
+          230.0
+        ],
+        [
+          183.0,
+          229.0
+        ],
+        [
+          183.0,
+          228.0
+        ],
+        [
+          183.0,
+          227.0
+        ],
+        [
+          183.0,
+          226.0
+        ],
+        [
+          183.0,
+          225.0
+        ],
+        [
+          183.0,
+          224.0
+        ],
+        [
+          183.0,
+          223.0
+        ],
+        [
+          183.0,
+          222.0
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "nodes": [
+        4,
+        10
+      ],
+      "points": [
+        [
+          183.0,
+          251.0
+        ],
+        [
+          184.0,
+          251.0
+        ],
+        [
+          185.0,
+          251.0
+        ],
+        [
+          186.0,
+          251.0
+        ],
+        [
+          187.0,
+          251.0
+        ],
+        [
+          188.0,
+          251.0
+        ],
+        [
+          189.0,
+          251.0
+        ],
+        [
+          190.0,
+          251.0
+        ],
+        [
+          191.0,
+          251.0
+        ],
+        [
+          192.0,
+          251.0
+        ],
+        [
+          193.0,
+          251.0
+        ],
+        [
+          194.0,
+          251.0
+        ],
+        [
+          195.0,
+          251.0
+        ],
+        [
+          196.0,
+          251.0
+        ],
+        [
+          197.0,
+          251.0
+        ],
+        [
+          198.0,
+          251.0
+        ],
+        [
+          199.0,
+          251.0
+        ],
+        [
+          200.0,
+          251.0
+        ],
+        [
+          201.0,
+          251.0
+        ],
+        [
+          202.0,
+          251.0
+        ],
+        [
+          203.0,
+          251.0
+        ],
+        [
+          204.0,
+          251.0
+        ],
+        [
+          205.0,
+          251.0
+        ],
+        [
+          206.0,
+          251.0
+        ],
+        [
+          207.0,
+          251.0
+        ],
+        [
+          208.0,
+          251.0
+        ],
+        [
+          209.0,
+          251.0
+        ],
+        [
+          210.0,
+          251.0
+        ],
+        [
+          211.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "nodes": [
+        5,
+        5
+      ],
+      "points": [
+        [
+          23.0,
+          146.0
+        ],
+        [
+          22.0,
+          146.0
+        ],
+        [
+          21.0,
+          145.0
+        ],
+        [
+          20.0,
+          144.0
+        ],
+        [
+          21.0,
+          143.0
+        ],
+        [
+          22.0,
+          142.0
+        ],
+        [
+          23.0,
+          142.0
+        ],
+        [
+          24.0,
+          143.0
+        ],
+        [
+          24.0,
+          144.0
+        ],
+        [
+          24.0,
+          145.0
+        ],
+        [
+          23.0,
+          146.0
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "nodes": [
+        5,
+        25
+      ],
+      "points": [
+        [
+          23.0,
+          146.0
+        ],
+        [
+          22.0,
+          146.0
+        ],
+        [
+          22.0,
+          147.0
+        ],
+        [
+          22.0,
+          148.0
+        ],
+        [
+          22.0,
+          149.0
+        ],
+        [
+          22.0,
+          150.0
+        ],
+        [
+          22.0,
+          151.0
+        ],
+        [
+          22.0,
+          152.0
+        ],
+        [
+          22.0,
+          153.0
+        ],
+        [
+          22.0,
+          154.0
+        ],
+        [
+          22.0,
+          155.0
+        ],
+        [
+          22.0,
+          156.0
+        ],
+        [
+          22.0,
+          157.0
+        ],
+        [
+          22.0,
+          158.0
+        ],
+        [
+          22.0,
+          159.0
+        ],
+        [
+          22.0,
+          160.0
+        ],
+        [
+          22.0,
+          161.0
+        ],
+        [
+          22.0,
+          162.0
+        ],
+        [
+          22.0,
+          163.0
+        ],
+        [
+          22.0,
+          164.0
+        ],
+        [
+          22.0,
+          165.0
+        ],
+        [
+          22.0,
+          166.0
+        ],
+        [
+          22.0,
+          167.0
+        ],
+        [
+          22.0,
+          168.0
+        ],
+        [
+          22.0,
+          169.0
+        ],
+        [
+          22.0,
+          170.0
+        ],
+        [
+          22.0,
+          171.0
+        ],
+        [
+          22.0,
+          172.0
+        ],
+        [
+          22.0,
+          173.0
+        ],
+        [
+          22.0,
+          174.0
+        ],
+        [
+          22.0,
+          175.0
+        ],
+        [
+          22.0,
+          176.0
+        ],
+        [
+          22.0,
+          177.0
+        ],
+        [
+          22.0,
+          178.0
+        ],
+        [
+          22.0,
+          179.0
+        ],
+        [
+          22.0,
+          180.0
+        ],
+        [
+          22.0,
+          181.0
+        ],
+        [
+          22.0,
+          182.0
+        ],
+        [
+          22.0,
+          183.0
+        ],
+        [
+          22.0,
+          184.0
+        ],
+        [
+          22.0,
+          185.0
+        ],
+        [
+          22.0,
+          186.0
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "nodes": [
+        5,
+        30
+      ],
+      "points": [
+        [
+          23.0,
+          146.0
+        ],
+        [
+          24.0,
+          145.0
+        ],
+        [
+          24.0,
+          144.0
+        ],
+        [
+          25.0,
+          144.0
+        ],
+        [
+          26.0,
+          144.0
+        ],
+        [
+          27.0,
+          144.0
+        ],
+        [
+          28.0,
+          144.0
+        ],
+        [
+          29.0,
+          144.0
+        ],
+        [
+          30.0,
+          144.0
+        ],
+        [
+          31.0,
+          144.0
+        ],
+        [
+          32.0,
+          144.0
+        ],
+        [
+          33.0,
+          144.0
+        ],
+        [
+          34.0,
+          144.0
+        ],
+        [
+          35.0,
+          144.0
+        ],
+        [
+          36.0,
+          144.0
+        ],
+        [
+          37.0,
+          144.0
+        ],
+        [
+          38.0,
+          144.0
+        ],
+        [
+          39.0,
+          144.0
+        ],
+        [
+          40.0,
+          144.0
+        ],
+        [
+          41.0,
+          144.0
+        ],
+        [
+          42.0,
+          144.0
+        ],
+        [
+          43.0,
+          144.0
+        ],
+        [
+          44.0,
+          144.0
+        ],
+        [
+          45.0,
+          144.0
+        ],
+        [
+          46.0,
+          144.0
+        ],
+        [
+          47.0,
+          144.0
+        ],
+        [
+          48.0,
+          144.0
+        ],
+        [
+          49.0,
+          144.0
+        ],
+        [
+          50.0,
+          144.0
+        ],
+        [
+          51.0,
+          144.0
+        ],
+        [
+          52.0,
+          144.0
+        ],
+        [
+          53.0,
+          144.0
+        ],
+        [
+          54.0,
+          144.0
+        ],
+        [
+          55.0,
+          144.0
+        ],
+        [
+          56.0,
+          144.0
+        ],
+        [
+          57.0,
+          144.0
+        ],
+        [
+          58.0,
+          144.0
+        ],
+        [
+          59.0,
+          144.0
+        ],
+        [
+          60.0,
+          144.0
+        ],
+        [
+          61.0,
+          144.0
+        ],
+        [
+          62.0,
+          144.0
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "nodes": [
+        6,
+        16
+      ],
+      "points": [
+        [
+          143.0,
+          251.0
+        ],
+        [
+          142.0,
+          251.0
+        ],
+        [
+          141.0,
+          251.0
+        ],
+        [
+          140.0,
+          251.0
+        ],
+        [
+          139.0,
+          251.0
+        ],
+        [
+          138.0,
+          251.0
+        ],
+        [
+          137.0,
+          251.0
+        ],
+        [
+          136.0,
+          251.0
+        ],
+        [
+          135.0,
+          251.0
+        ],
+        [
+          134.0,
+          251.0
+        ],
+        [
+          133.0,
+          251.0
+        ],
+        [
+          132.0,
+          251.0
+        ],
+        [
+          131.0,
+          251.0
+        ],
+        [
+          130.0,
+          251.0
+        ],
+        [
+          129.0,
+          251.0
+        ],
+        [
+          128.0,
+          251.0
+        ],
+        [
+          127.0,
+          251.0
+        ],
+        [
+          126.0,
+          251.0
+        ],
+        [
+          125.0,
+          251.0
+        ],
+        [
+          124.0,
+          251.0
+        ],
+        [
+          123.0,
+          251.0
+        ],
+        [
+          122.0,
+          251.0
+        ],
+        [
+          121.0,
+          251.0
+        ],
+        [
+          120.0,
+          251.0
+        ],
+        [
+          119.0,
+          251.0
+        ],
+        [
+          118.0,
+          251.0
+        ],
+        [
+          117.0,
+          251.0
+        ],
+        [
+          116.0,
+          251.0
+        ],
+        [
+          115.0,
+          251.0
+        ],
+        [
+          114.0,
+          251.0
+        ],
+        [
+          113.0,
+          251.0
+        ],
+        [
+          112.0,
+          251.0
+        ],
+        [
+          111.0,
+          251.0
+        ],
+        [
+          110.0,
+          251.0
+        ],
+        [
+          109.0,
+          251.0
+        ],
+        [
+          108.0,
+          251.0
+        ],
+        [
+          107.0,
+          251.0
+        ],
+        [
+          106.0,
+          251.0
+        ],
+        [
+          105.0,
+          251.0
+        ],
+        [
+          104.0,
+          251.0
+        ],
+        [
+          103.0,
+          251.0
+        ],
+        [
+          102.0,
+          251.0
+        ],
+        [
+          101.0,
+          251.0
+        ],
+        [
+          100.0,
+          251.0
+        ],
+        [
+          99.0,
+          251.0
+        ],
+        [
+          98.0,
+          251.0
+        ],
+        [
+          97.0,
+          251.0
+        ],
+        [
+          96.0,
+          251.0
+        ],
+        [
+          95.0,
+          251.0
+        ],
+        [
+          94.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "nodes": [
+        6,
+        40
+      ],
+      "points": [
+        [
+          143.0,
+          251.0
+        ],
+        [
+          143.0,
+          250.0
+        ],
+        [
+          143.0,
+          249.0
+        ],
+        [
+          143.0,
+          248.0
+        ],
+        [
+          143.0,
+          247.0
+        ],
+        [
+          143.0,
+          246.0
+        ],
+        [
+          143.0,
+          245.0
+        ],
+        [
+          143.0,
+          244.0
+        ],
+        [
+          143.0,
+          243.0
+        ],
+        [
+          143.0,
+          242.0
+        ],
+        [
+          143.0,
+          241.0
+        ]
+      ]
+    },
+    {
+      "id": 19,
+      "nodes": [
+        7,
+        44
+      ],
+      "points": [
+        [
+          240.0,
+          144.0
+        ],
+        [
+          239.0,
+          144.0
+        ],
+        [
+          238.0,
+          144.0
+        ],
+        [
+          237.0,
+          144.0
+        ],
+        [
+          236.0,
+          144.0
+        ],
+        [
+          235.0,
+          144.0
+        ],
+        [
+          234.0,
+          144.0
+        ],
+        [
+          233.0,
+          144.0
+        ],
+        [
+          232.0,
+          144.0
+        ],
+        [
+          231.0,
+          144.0
+        ],
+        [
+          230.0,
+          144.0
+        ],
+        [
+          229.0,
+          144.0
+        ],
+        [
+          228.0,
+          144.0
+        ],
+        [
+          227.0,
+          144.0
+        ],
+        [
+          226.0,
+          144.0
+        ],
+        [
+          225.0,
+          144.0
+        ],
+        [
+          224.0,
+          144.0
+        ],
+        [
+          223.0,
+          144.0
+        ],
+        [
+          222.0,
+          144.0
+        ],
+        [
+          221.0,
+          144.0
+        ],
+        [
+          220.0,
+          144.0
+        ],
+        [
+          219.0,
+          144.0
+        ],
+        [
+          218.0,
+          144.0
+        ],
+        [
+          217.0,
+          144.0
+        ],
+        [
+          216.0,
+          144.0
+        ],
+        [
+          215.0,
+          144.0
+        ],
+        [
+          214.0,
+          144.0
+        ],
+        [
+          213.0,
+          144.0
+        ],
+        [
+          212.0,
+          144.0
+        ],
+        [
+          211.0,
+          144.0
+        ],
+        [
+          210.0,
+          144.0
+        ],
+        [
+          209.0,
+          144.0
+        ],
+        [
+          208.0,
+          144.0
+        ],
+        [
+          207.0,
+          144.0
+        ],
+        [
+          206.0,
+          144.0
+        ],
+        [
+          205.0,
+          144.0
+        ],
+        [
+          204.0,
+          144.0
+        ],
+        [
+          203.0,
+          144.0
+        ],
+        [
+          202.0,
+          144.0
+        ],
+        [
+          201.0,
+          144.0
+        ],
+        [
+          200.0,
+          144.0
+        ],
+        [
+          199.0,
+          143.0
+        ],
+        [
+          198.0,
+          142.0
+        ],
+        [
+          198.0,
+          141.0
+        ],
+        [
+          198.0,
+          140.0
+        ],
+        [
+          198.0,
+          139.0
+        ],
+        [
+          198.0,
+          138.0
+        ],
+        [
+          198.0,
+          137.0
+        ],
+        [
+          198.0,
+          136.0
+        ],
+        [
+          198.0,
+          135.0
+        ],
+        [
+          199.0,
+          134.0
+        ],
+        [
+          199.0,
+          133.0
+        ],
+        [
+          199.0,
+          132.0
+        ],
+        [
+          198.0,
+          131.0
+        ],
+        [
+          198.0,
+          130.0
+        ],
+        [
+          198.0,
+          129.0
+        ],
+        [
+          198.0,
+          128.0
+        ],
+        [
+          198.0,
+          127.0
+        ],
+        [
+          198.0,
+          126.0
+        ],
+        [
+          198.0,
+          125.0
+        ],
+        [
+          198.0,
+          124.0
+        ],
+        [
+          198.0,
+          123.0
+        ],
+        [
+          198.0,
+          122.0
+        ],
+        [
+          198.0,
+          121.0
+        ],
+        [
+          199.0,
+          120.0
+        ],
+        [
+          199.0,
+          119.0
+        ],
+        [
+          199.0,
+          118.0
+        ],
+        [
+          199.0,
+          117.0
+        ],
+        [
+          199.0,
+          116.0
+        ],
+        [
+          199.0,
+          115.0
+        ],
+        [
+          199.0,
+          114.0
+        ],
+        [
+          199.0,
+          113.0
+        ],
+        [
+          199.0,
+          112.0
+        ],
+        [
+          199.0,
+          111.0
+        ],
+        [
+          199.0,
+          110.0
+        ],
+        [
+          199.0,
+          109.0
+        ],
+        [
+          199.0,
+          108.0
+        ],
+        [
+          198.0,
+          107.0
+        ],
+        [
+          197.0,
+          107.0
+        ],
+        [
+          196.0,
+          107.0
+        ],
+        [
+          195.0,
+          107.0
+        ],
+        [
+          194.0,
+          107.0
+        ],
+        [
+          193.0,
+          107.0
+        ],
+        [
+          192.0,
+          107.0
+        ],
+        [
+          191.0,
+          107.0
+        ],
+        [
+          190.0,
+          107.0
+        ],
+        [
+          189.0,
+          107.0
+        ],
+        [
+          188.0,
+          107.0
+        ],
+        [
+          187.0,
+          107.0
+        ],
+        [
+          186.0,
+          107.0
+        ],
+        [
+          185.0,
+          107.0
+        ],
+        [
+          184.0,
+          107.0
+        ],
+        [
+          183.0,
+          107.0
+        ],
+        [
+          182.0,
+          107.0
+        ],
+        [
+          181.0,
+          107.0
+        ],
+        [
+          180.0,
+          107.0
+        ],
+        [
+          179.0,
+          107.0
+        ],
+        [
+          178.0,
+          107.0
+        ],
+        [
+          177.0,
+          107.0
+        ],
+        [
+          176.0,
+          107.0
+        ],
+        [
+          175.0,
+          107.0
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "nodes": [
+        7,
+        50
+      ],
+      "points": [
+        [
+          240.0,
+          144.0
+        ],
+        [
+          240.0,
+          143.0
+        ],
+        [
+          240.0,
+          142.0
+        ],
+        [
+          240.0,
+          141.0
+        ],
+        [
+          240.0,
+          140.0
+        ],
+        [
+          240.0,
+          139.0
+        ],
+        [
+          240.0,
+          138.0
+        ],
+        [
+          240.0,
+          137.0
+        ],
+        [
+          240.0,
+          136.0
+        ],
+        [
+          240.0,
+          135.0
+        ],
+        [
+          240.0,
+          134.0
+        ],
+        [
+          240.0,
+          133.0
+        ],
+        [
+          240.0,
+          132.0
+        ],
+        [
+          240.0,
+          131.0
+        ],
+        [
+          240.0,
+          130.0
+        ],
+        [
+          240.0,
+          129.0
+        ],
+        [
+          240.0,
+          128.0
+        ],
+        [
+          240.0,
+          127.0
+        ],
+        [
+          240.0,
+          126.0
+        ],
+        [
+          240.0,
+          125.0
+        ],
+        [
+          240.0,
+          124.0
+        ],
+        [
+          240.0,
+          123.0
+        ],
+        [
+          240.0,
+          122.0
+        ],
+        [
+          240.0,
+          121.0
+        ],
+        [
+          240.0,
+          120.0
+        ],
+        [
+          240.0,
+          119.0
+        ]
+      ]
+    },
+    {
+      "id": 21,
+      "nodes": [
+        7,
+        51
+      ],
+      "points": [
+        [
+          240.0,
+          144.0
+        ],
+        [
+          240.0,
+          145.0
+        ],
+        [
+          240.0,
+          146.0
+        ],
+        [
+          240.0,
+          147.0
+        ],
+        [
+          240.0,
+          148.0
+        ],
+        [
+          240.0,
+          149.0
+        ],
+        [
+          240.0,
+          150.0
+        ],
+        [
+          240.0,
+          151.0
+        ],
+        [
+          240.0,
+          152.0
+        ],
+        [
+          240.0,
+          153.0
+        ],
+        [
+          240.0,
+          154.0
+        ],
+        [
+          240.0,
+          155.0
+        ],
+        [
+          240.0,
+          156.0
+        ],
+        [
+          240.0,
+          157.0
+        ],
+        [
+          240.0,
+          158.0
+        ],
+        [
+          240.0,
+          159.0
+        ],
+        [
+          240.0,
+          160.0
+        ],
+        [
+          240.0,
+          161.0
+        ],
+        [
+          240.0,
+          162.0
+        ],
+        [
+          240.0,
+          163.0
+        ],
+        [
+          240.0,
+          164.0
+        ],
+        [
+          240.0,
+          165.0
+        ],
+        [
+          240.0,
+          166.0
+        ],
+        [
+          240.0,
+          167.0
+        ],
+        [
+          240.0,
+          168.0
+        ],
+        [
+          240.0,
+          169.0
+        ]
+      ]
+    },
+    {
+      "id": 22,
+      "nodes": [
+        7,
+        53
+      ],
+      "points": [
+        [
+          240.0,
+          144.0
+        ],
+        [
+          241.0,
+          144.0
+        ],
+        [
+          242.0,
+          144.0
+        ],
+        [
+          243.0,
+          144.0
+        ],
+        [
+          244.0,
+          144.0
+        ],
+        [
+          245.0,
+          144.0
+        ],
+        [
+          246.0,
+          144.0
+        ],
+        [
+          247.0,
+          144.0
+        ],
+        [
+          248.0,
+          144.0
+        ],
+        [
+          249.0,
+          144.0
+        ],
+        [
+          250.0,
+          144.0
+        ],
+        [
+          251.0,
+          144.0
+        ],
+        [
+          252.0,
+          144.0
+        ],
+        [
+          253.0,
+          144.0
+        ],
+        [
+          254.0,
+          144.0
+        ],
+        [
+          255.0,
+          144.0
+        ],
+        [
+          256.0,
+          144.0
+        ],
+        [
+          257.0,
+          144.0
+        ],
+        [
+          258.0,
+          144.0
+        ],
+        [
+          259.0,
+          144.0
+        ],
+        [
+          260.0,
+          144.0
+        ],
+        [
+          261.0,
+          144.0
+        ]
+      ]
+    },
+    {
+      "id": 23,
+      "nodes": [
+        8,
+        32
+      ],
+      "points": [
+        [
+          143.0,
+          37.0
+        ],
+        [
+          142.0,
+          37.0
+        ],
+        [
+          141.0,
+          37.0
+        ],
+        [
+          140.0,
+          37.0
+        ],
+        [
+          139.0,
+          37.0
+        ],
+        [
+          138.0,
+          37.0
+        ],
+        [
+          137.0,
+          37.0
+        ],
+        [
+          136.0,
+          37.0
+        ],
+        [
+          135.0,
+          37.0
+        ],
+        [
+          134.0,
+          37.0
+        ],
+        [
+          133.0,
+          37.0
+        ],
+        [
+          132.0,
+          37.0
+        ],
+        [
+          131.0,
+          37.0
+        ],
+        [
+          130.0,
+          37.0
+        ],
+        [
+          129.0,
+          37.0
+        ],
+        [
+          128.0,
+          37.0
+        ],
+        [
+          127.0,
+          37.0
+        ],
+        [
+          126.0,
+          37.0
+        ],
+        [
+          125.0,
+          37.0
+        ],
+        [
+          124.0,
+          37.0
+        ],
+        [
+          123.0,
+          37.0
+        ],
+        [
+          122.0,
+          37.0
+        ],
+        [
+          121.0,
+          37.0
+        ],
+        [
+          120.0,
+          37.0
+        ],
+        [
+          119.0,
+          37.0
+        ],
+        [
+          118.0,
+          37.0
+        ],
+        [
+          117.0,
+          37.0
+        ],
+        [
+          116.0,
+          37.0
+        ],
+        [
+          115.0,
+          37.0
+        ],
+        [
+          114.0,
+          37.0
+        ],
+        [
+          113.0,
+          37.0
+        ],
+        [
+          112.0,
+          37.0
+        ],
+        [
+          111.0,
+          37.0
+        ],
+        [
+          110.0,
+          37.0
+        ],
+        [
+          109.0,
+          37.0
+        ],
+        [
+          108.0,
+          37.0
+        ],
+        [
+          107.0,
+          37.0
+        ],
+        [
+          106.0,
+          37.0
+        ],
+        [
+          105.0,
+          37.0
+        ],
+        [
+          104.0,
+          37.0
+        ],
+        [
+          103.0,
+          37.0
+        ],
+        [
+          102.0,
+          37.0
+        ],
+        [
+          101.0,
+          37.0
+        ],
+        [
+          100.0,
+          37.0
+        ],
+        [
+          99.0,
+          37.0
+        ],
+        [
+          98.0,
+          37.0
+        ],
+        [
+          97.0,
+          37.0
+        ],
+        [
+          96.0,
+          37.0
+        ],
+        [
+          95.0,
+          37.0
+        ],
+        [
+          94.0,
+          38.0
+        ],
+        [
+          94.0,
+          39.0
+        ],
+        [
+          94.0,
+          40.0
+        ],
+        [
+          94.0,
+          41.0
+        ],
+        [
+          93.0,
+          42.0
+        ],
+        [
+          93.0,
+          43.0
+        ],
+        [
+          93.0,
+          44.0
+        ],
+        [
+          93.0,
+          45.0
+        ],
+        [
+          93.0,
+          46.0
+        ],
+        [
+          93.0,
+          47.0
+        ],
+        [
+          93.0,
+          48.0
+        ],
+        [
+          93.0,
+          49.0
+        ],
+        [
+          93.0,
+          50.0
+        ],
+        [
+          93.0,
+          51.0
+        ],
+        [
+          93.0,
+          52.0
+        ],
+        [
+          93.0,
+          53.0
+        ],
+        [
+          93.0,
+          54.0
+        ],
+        [
+          93.0,
+          55.0
+        ],
+        [
+          93.0,
+          56.0
+        ],
+        [
+          93.0,
+          57.0
+        ],
+        [
+          93.0,
+          58.0
+        ],
+        [
+          94.0,
+          59.0
+        ],
+        [
+          94.0,
+          60.0
+        ],
+        [
+          94.0,
+          61.0
+        ],
+        [
+          94.0,
+          62.0
+        ],
+        [
+          94.0,
+          63.0
+        ],
+        [
+          94.0,
+          64.0
+        ]
+      ]
+    },
+    {
+      "id": 24,
+      "nodes": [
+        8,
+        37
+      ],
+      "points": [
+        [
+          143.0,
+          37.0
+        ],
+        [
+          143.0,
+          38.0
+        ],
+        [
+          143.0,
+          39.0
+        ],
+        [
+          143.0,
+          40.0
+        ],
+        [
+          143.0,
+          41.0
+        ],
+        [
+          143.0,
+          42.0
+        ],
+        [
+          143.0,
+          43.0
+        ],
+        [
+          143.0,
+          44.0
+        ],
+        [
+          143.0,
+          45.0
+        ],
+        [
+          143.0,
+          46.0
+        ],
+        [
+          143.0,
+          47.0
+        ],
+        [
+          143.0,
+          48.0
+        ],
+        [
+          143.0,
+          49.0
+        ],
+        [
+          143.0,
+          50.0
+        ],
+        [
+          143.0,
+          51.0
+        ],
+        [
+          143.0,
+          52.0
+        ],
+        [
+          143.0,
+          53.0
+        ],
+        [
+          143.0,
+          54.0
+        ],
+        [
+          143.0,
+          55.0
+        ],
+        [
+          143.0,
+          56.0
+        ],
+        [
+          143.0,
+          57.0
+        ]
+      ]
+    },
+    {
+      "id": 25,
+      "nodes": [
+        9,
+        14
+      ],
+      "points": [
+        [
+          330.0,
+          251.0
+        ],
+        [
+          329.0,
+          251.0
+        ],
+        [
+          328.0,
+          251.0
+        ],
+        [
+          327.0,
+          251.0
+        ],
+        [
+          326.0,
+          251.0
+        ],
+        [
+          325.0,
+          251.0
+        ],
+        [
+          324.0,
+          251.0
+        ],
+        [
+          323.0,
+          251.0
+        ],
+        [
+          322.0,
+          251.0
+        ],
+        [
+          321.0,
+          251.0
+        ],
+        [
+          320.0,
+          251.0
+        ],
+        [
+          319.0,
+          251.0
+        ],
+        [
+          318.0,
+          251.0
+        ],
+        [
+          317.0,
+          251.0
+        ],
+        [
+          316.0,
+          251.0
+        ],
+        [
+          315.0,
+          251.0
+        ],
+        [
+          314.0,
+          251.0
+        ],
+        [
+          313.0,
+          251.0
+        ],
+        [
+          312.0,
+          251.0
+        ],
+        [
+          311.0,
+          251.0
+        ],
+        [
+          310.0,
+          251.0
+        ],
+        [
+          309.0,
+          251.0
+        ],
+        [
+          308.0,
+          251.0
+        ],
+        [
+          307.0,
+          251.0
+        ],
+        [
+          306.0,
+          251.0
+        ],
+        [
+          305.0,
+          251.0
+        ],
+        [
+          304.0,
+          251.0
+        ],
+        [
+          303.0,
+          251.0
+        ],
+        [
+          302.0,
+          251.0
+        ],
+        [
+          301.0,
+          251.0
+        ],
+        [
+          300.0,
+          251.0
+        ],
+        [
+          299.0,
+          251.0
+        ],
+        [
+          298.0,
+          251.0
+        ],
+        [
+          297.0,
+          251.0
+        ],
+        [
+          296.0,
+          251.0
+        ],
+        [
+          295.0,
+          251.0
+        ],
+        [
+          294.0,
+          251.0
+        ],
+        [
+          293.0,
+          251.0
+        ],
+        [
+          292.0,
+          251.0
+        ],
+        [
+          291.0,
+          251.0
+        ],
+        [
+          290.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 26,
+      "nodes": [
+        9,
+        63
+      ],
+      "points": [
+        [
+          330.0,
+          251.0
+        ],
+        [
+          330.0,
+          250.0
+        ],
+        [
+          330.0,
+          249.0
+        ],
+        [
+          330.0,
+          248.0
+        ],
+        [
+          330.0,
+          247.0
+        ],
+        [
+          330.0,
+          246.0
+        ],
+        [
+          330.0,
+          245.0
+        ],
+        [
+          330.0,
+          244.0
+        ],
+        [
+          330.0,
+          243.0
+        ],
+        [
+          330.0,
+          242.0
+        ],
+        [
+          330.0,
+          241.0
+        ],
+        [
+          330.0,
+          240.0
+        ],
+        [
+          330.0,
+          239.0
+        ],
+        [
+          330.0,
+          238.0
+        ],
+        [
+          330.0,
+          237.0
+        ],
+        [
+          330.0,
+          236.0
+        ],
+        [
+          330.0,
+          235.0
+        ],
+        [
+          330.0,
+          234.0
+        ],
+        [
+          330.0,
+          233.0
+        ],
+        [
+          330.0,
+          232.0
+        ],
+        [
+          330.0,
+          231.0
+        ],
+        [
+          330.0,
+          230.0
+        ],
+        [
+          330.0,
+          229.0
+        ],
+        [
+          330.0,
+          228.0
+        ],
+        [
+          330.0,
+          227.0
+        ],
+        [
+          330.0,
+          226.0
+        ],
+        [
+          330.0,
+          225.0
+        ],
+        [
+          330.0,
+          224.0
+        ],
+        [
+          330.0,
+          223.0
+        ],
+        [
+          330.0,
+          222.0
+        ]
+      ]
+    },
+    {
+      "id": 27,
+      "nodes": [
+        9,
+        12
+      ],
+      "points": [
+        [
+          330.0,
+          251.0
+        ],
+        [
+          331.0,
+          251.0
+        ],
+        [
+          332.0,
+          251.0
+        ],
+        [
+          333.0,
+          251.0
+        ],
+        [
+          334.0,
+          251.0
+        ],
+        [
+          335.0,
+          251.0
+        ],
+        [
+          336.0,
+          251.0
+        ],
+        [
+          337.0,
+          251.0
+        ],
+        [
+          338.0,
+          251.0
+        ],
+        [
+          339.0,
+          251.0
+        ],
+        [
+          340.0,
+          251.0
+        ],
+        [
+          341.0,
+          251.0
+        ],
+        [
+          342.0,
+          251.0
+        ],
+        [
+          343.0,
+          251.0
+        ],
+        [
+          344.0,
+          251.0
+        ],
+        [
+          345.0,
+          251.0
+        ],
+        [
+          346.0,
+          251.0
+        ],
+        [
+          347.0,
+          251.0
+        ],
+        [
+          348.0,
+          251.0
+        ],
+        [
+          349.0,
+          251.0
+        ],
+        [
+          350.0,
+          251.0
+        ],
+        [
+          351.0,
+          251.0
+        ],
+        [
+          352.0,
+          251.0
+        ],
+        [
+          353.0,
+          251.0
+        ],
+        [
+          354.0,
+          251.0
+        ],
+        [
+          355.0,
+          251.0
+        ],
+        [
+          356.0,
+          251.0
+        ],
+        [
+          357.0,
+          251.0
+        ],
+        [
+          358.0,
+          251.0
+        ],
+        [
+          359.0,
+          251.0
+        ],
+        [
+          360.0,
+          251.0
+        ],
+        [
+          361.0,
+          251.0
+        ],
+        [
+          362.0,
+          251.0
+        ],
+        [
+          363.0,
+          251.0
+        ],
+        [
+          364.0,
+          251.0
+        ],
+        [
+          365.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 28,
+      "nodes": [
+        10,
+        48
+      ],
+      "points": [
+        [
+          211.0,
+          251.0
+        ],
+        [
+          211.0,
+          252.0
+        ],
+        [
+          211.0,
+          253.0
+        ],
+        [
+          211.0,
+          254.0
+        ],
+        [
+          211.0,
+          255.0
+        ],
+        [
+          211.0,
+          256.0
+        ],
+        [
+          211.0,
+          257.0
+        ],
+        [
+          211.0,
+          258.0
+        ],
+        [
+          211.0,
+          259.0
+        ],
+        [
+          211.0,
+          260.0
+        ]
+      ]
+    },
+    {
+      "id": 29,
+      "nodes": [
+        11,
+        38
+      ],
+      "points": [
+        [
+          143.0,
+          107.0
+        ],
+        [
+          143.0,
+          106.0
+        ],
+        [
+          143.0,
+          105.0
+        ],
+        [
+          143.0,
+          104.0
+        ],
+        [
+          143.0,
+          103.0
+        ],
+        [
+          143.0,
+          102.0
+        ],
+        [
+          143.0,
+          101.0
+        ],
+        [
+          143.0,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": 30,
+      "nodes": [
+        11,
+        39
+      ],
+      "points": [
+        [
+          143.0,
+          107.0
+        ],
+        [
+          143.0,
+          108.0
+        ],
+        [
+          143.0,
+          109.0
+        ],
+        [
+          143.0,
+          110.0
+        ],
+        [
+          143.0,
+          111.0
+        ],
+        [
+          143.0,
+          112.0
+        ],
+        [
+          143.0,
+          113.0
+        ],
+        [
+          143.0,
+          114.0
+        ],
+        [
+          143.0,
+          115.0
+        ],
+        [
+          143.0,
+          116.0
+        ],
+        [
+          143.0,
+          117.0
+        ],
+        [
+          143.0,
+          118.0
+        ],
+        [
+          143.0,
+          119.0
+        ],
+        [
+          143.0,
+          120.0
+        ],
+        [
+          143.0,
+          121.0
+        ]
+      ]
+    },
+    {
+      "id": 31,
+      "nodes": [
+        11,
+        43
+      ],
+      "points": [
+        [
+          143.0,
+          107.0
+        ],
+        [
+          144.0,
+          107.0
+        ],
+        [
+          145.0,
+          107.0
+        ],
+        [
+          146.0,
+          107.0
+        ],
+        [
+          147.0,
+          107.0
+        ],
+        [
+          148.0,
+          107.0
+        ],
+        [
+          149.0,
+          107.0
+        ],
+        [
+          150.0,
+          107.0
+        ],
+        [
+          151.0,
+          107.0
+        ],
+        [
+          152.0,
+          107.0
+        ],
+        [
+          153.0,
+          107.0
+        ],
+        [
+          154.0,
+          107.0
+        ],
+        [
+          155.0,
+          107.0
+        ],
+        [
+          156.0,
+          107.0
+        ],
+        [
+          157.0,
+          107.0
+        ],
+        [
+          158.0,
+          107.0
+        ],
+        [
+          159.0,
+          107.0
+        ],
+        [
+          160.0,
+          107.0
+        ],
+        [
+          161.0,
+          107.0
+        ],
+        [
+          162.0,
+          107.0
+        ],
+        [
+          163.0,
+          107.0
+        ]
+      ]
+    },
+    {
+      "id": 32,
+      "nodes": [
+        12,
+        65
+      ],
+      "points": [
+        [
+          365.0,
+          251.0
+        ],
+        [
+          365.0,
+          250.0
+        ],
+        [
+          365.0,
+          249.0
+        ],
+        [
+          365.0,
+          248.0
+        ],
+        [
+          365.0,
+          247.0
+        ],
+        [
+          365.0,
+          246.0
+        ],
+        [
+          365.0,
+          245.0
+        ],
+        [
+          365.0,
+          244.0
+        ],
+        [
+          365.0,
+          243.0
+        ],
+        [
+          365.0,
+          242.0
+        ],
+        [
+          365.0,
+          241.0
+        ],
+        [
+          365.0,
+          240.0
+        ],
+        [
+          365.0,
+          239.0
+        ],
+        [
+          365.0,
+          238.0
+        ],
+        [
+          365.0,
+          237.0
+        ],
+        [
+          365.0,
+          236.0
+        ],
+        [
+          365.0,
+          235.0
+        ],
+        [
+          365.0,
+          234.0
+        ],
+        [
+          365.0,
+          233.0
+        ],
+        [
+          365.0,
+          232.0
+        ],
+        [
+          365.0,
+          231.0
+        ],
+        [
+          365.0,
+          230.0
+        ],
+        [
+          365.0,
+          229.0
+        ],
+        [
+          365.0,
+          228.0
+        ],
+        [
+          365.0,
+          227.0
+        ],
+        [
+          365.0,
+          226.0
+        ],
+        [
+          365.0,
+          225.0
+        ],
+        [
+          365.0,
+          224.0
+        ],
+        [
+          365.0,
+          223.0
+        ],
+        [
+          365.0,
+          222.0
+        ],
+        [
+          365.0,
+          221.0
+        ],
+        [
+          365.0,
+          220.0
+        ],
+        [
+          365.0,
+          219.0
+        ],
+        [
+          365.0,
+          218.0
+        ],
+        [
+          365.0,
+          217.0
+        ],
+        [
+          365.0,
+          216.0
+        ],
+        [
+          365.0,
+          215.0
+        ],
+        [
+          365.0,
+          214.0
+        ],
+        [
+          365.0,
+          213.0
+        ],
+        [
+          365.0,
+          212.0
+        ],
+        [
+          365.0,
+          211.0
+        ],
+        [
+          365.0,
+          210.0
+        ],
+        [
+          365.0,
+          209.0
+        ],
+        [
+          365.0,
+          208.0
+        ],
+        [
+          365.0,
+          207.0
+        ]
+      ]
+    },
+    {
+      "id": 33,
+      "nodes": [
+        12,
+        67
+      ],
+      "points": [
+        [
+          365.0,
+          251.0
+        ],
+        [
+          366.0,
+          251.0
+        ],
+        [
+          367.0,
+          251.0
+        ],
+        [
+          368.0,
+          251.0
+        ],
+        [
+          369.0,
+          251.0
+        ],
+        [
+          370.0,
+          251.0
+        ],
+        [
+          371.0,
+          251.0
+        ],
+        [
+          372.0,
+          251.0
+        ],
+        [
+          373.0,
+          251.0
+        ],
+        [
+          374.0,
+          251.0
+        ],
+        [
+          375.0,
+          251.0
+        ],
+        [
+          376.0,
+          251.0
+        ],
+        [
+          377.0,
+          251.0
+        ],
+        [
+          378.0,
+          251.0
+        ],
+        [
+          379.0,
+          251.0
+        ],
+        [
+          380.0,
+          251.0
+        ],
+        [
+          381.0,
+          251.0
+        ],
+        [
+          382.0,
+          251.0
+        ],
+        [
+          383.0,
+          251.0
+        ],
+        [
+          384.0,
+          251.0
+        ],
+        [
+          385.0,
+          251.0
+        ],
+        [
+          386.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 34,
+      "nodes": [
+        13,
+        72
+      ],
+      "points": [
+        [
+          398.0,
+          251.0
+        ],
+        [
+          397.0,
+          251.0
+        ],
+        [
+          396.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 35,
+      "nodes": [
+        13,
+        74
+      ],
+      "points": [
+        [
+          398.0,
+          251.0
+        ],
+        [
+          398.0,
+          250.0
+        ],
+        [
+          398.0,
+          249.0
+        ]
+      ]
+    },
+    {
+      "id": 36,
+      "nodes": [
+        13,
+        75
+      ],
+      "points": [
+        [
+          398.0,
+          251.0
+        ],
+        [
+          398.0,
+          252.0
+        ],
+        [
+          398.0,
+          253.0
+        ],
+        [
+          398.0,
+          254.0
+        ]
+      ]
+    },
+    {
+      "id": 37,
+      "nodes": [
+        13,
+        76
+      ],
+      "points": [
+        [
+          398.0,
+          251.0
+        ],
+        [
+          399.0,
+          251.0
+        ],
+        [
+          400.0,
+          251.0
+        ]
+      ]
+    },
+    {
+      "id": 38,
+      "nodes": [
+        14,
+        59
+      ],
+      "points": [
+        [
+          290.0,
+          251.0
+        ],
+        [
+          290.0,
+          250.0
+        ],
+        [
+          290.0,
+          249.0
+        ],
+        [
+          290.0,
+          248.0
+        ],
+        [
+          290.0,
+          247.0
+        ],
+        [
+          290.0,
+          246.0
+        ],
+        [
+          290.0,
+          245.0
+        ],
+        [
+          290.0,
+          244.0
+        ],
+        [
+          290.0,
+          243.0
+        ],
+        [
+          290.0,
+          242.0
+        ],
+        [
+          290.0,
+          241.0
+        ]
+      ]
+    },
+    {
+      "id": 39,
+      "nodes": [
+        15,
+        41
+      ],
+      "points": [
+        [
+          144.0,
+          179.0
+        ],
+        [
+          144.0,
+          178.0
+        ],
+        [
+          144.0,
+          177.0
+        ],
+        [
+          144.0,
+          176.0
+        ],
+        [
+          144.0,
+          175.0
+        ],
+        [
+          144.0,
+          174.0
+        ],
+        [
+          144.0,
+          173.0
+        ],
+        [
+          144.0,
+          172.0
+        ],
+        [
+          144.0,
+          171.0
+        ],
+        [
+          144.0,
+          170.0
+        ],
+        [
+          144.0,
+          169.0
+        ],
+        [
+          144.0,
+          168.0
+        ],
+        [
+          144.0,
+          167.0
+        ],
+        [
+          144.0,
+          166.0
+        ],
+        [
+          144.0,
+          165.0
+        ]
+      ]
+    },
+    {
+      "id": 40,
+      "nodes": [
+        15,
+        42
+      ],
+      "points": [
+        [
+          144.0,
+          179.0
+        ],
+        [
+          144.0,
+          180.0
+        ],
+        [
+          144.0,
+          181.0
+        ],
+        [
+          144.0,
+          182.0
+        ],
+        [
+          144.0,
+          183.0
+        ],
+        [
+          144.0,
+          184.0
+        ],
+        [
+          144.0,
+          185.0
+        ],
+        [
+          144.0,
+          186.0
+        ],
+        [
+          144.0,
+          187.0
+        ],
+        [
+          144.0,
+          188.0
+        ],
+        [
+          144.0,
+          189.0
+        ],
+        [
+          144.0,
+          190.0
+        ],
+        [
+          144.0,
+          191.0
+        ],
+        [
+          144.0,
+          192.0
+        ],
+        [
+          144.0,
+          193.0
+        ],
+        [
+          144.0,
+          194.0
+        ],
+        [
+          144.0,
+          195.0
+        ],
+        [
+          144.0,
+          196.0
+        ],
+        [
+          144.0,
+          197.0
+        ],
+        [
+          144.0,
+          198.0
+        ]
+      ]
+    },
+    {
+      "id": 41,
+      "nodes": [
+        15,
+        45
+      ],
+      "points": [
+        [
+          144.0,
+          179.0
+        ],
+        [
+          145.0,
+          179.0
+        ],
+        [
+          146.0,
+          179.0
+        ],
+        [
+          147.0,
+          179.0
+        ],
+        [
+          148.0,
+          179.0
+        ],
+        [
+          149.0,
+          179.0
+        ],
+        [
+          150.0,
+          179.0
+        ],
+        [
+          151.0,
+          179.0
+        ],
+        [
+          152.0,
+          179.0
+        ],
+        [
+          153.0,
+          179.0
+        ],
+        [
+          154.0,
+          179.0
+        ],
+        [
+          155.0,
+          179.0
+        ],
+        [
+          156.0,
+          179.0
+        ],
+        [
+          157.0,
+          179.0
+        ],
+        [
+          158.0,
+          179.0
+        ],
+        [
+          159.0,
+          179.0
+        ],
+        [
+          160.0,
+          179.0
+        ],
+        [
+          161.0,
+          179.0
+        ],
+        [
+          162.0,
+          179.0
+        ],
+        [
+          163.0,
+          179.0
+        ],
+        [
+          164.0,
+          179.0
+        ],
+        [
+          165.0,
+          179.0
+        ],
+        [
+          166.0,
+          179.0
+        ],
+        [
+          167.0,
+          179.0
+        ],
+        [
+          168.0,
+          179.0
+        ],
+        [
+          169.0,
+          179.0
+        ],
+        [
+          170.0,
+          179.0
+        ],
+        [
+          171.0,
+          179.0
+        ],
+        [
+          172.0,
+          179.0
+        ],
+        [
+          173.0,
+          179.0
+        ],
+        [
+          174.0,
+          179.0
+        ],
+        [
+          175.0,
+          179.0
+        ],
+        [
+          176.0,
+          179.0
+        ],
+        [
+          177.0,
+          179.0
+        ],
+        [
+          178.0,
+          179.0
+        ],
+        [
+          179.0,
+          179.0
+        ],
+        [
+          180.0,
+          179.0
+        ],
+        [
+          181.0,
+          179.0
+        ],
+        [
+          182.0,
+          179.0
+        ],
+        [
+          183.0,
+          180.0
+        ],
+        [
+          183.0,
+          181.0
+        ],
+        [
+          183.0,
+          182.0
+        ],
+        [
+          183.0,
+          183.0
+        ],
+        [
+          183.0,
+          184.0
+        ],
+        [
+          183.0,
+          185.0
+        ],
+        [
+          183.0,
+          186.0
+        ],
+        [
+          183.0,
+          187.0
+        ],
+        [
+          183.0,
+          188.0
+        ],
+        [
+          183.0,
+          189.0
+        ],
+        [
+          183.0,
+          190.0
+        ],
+        [
+          183.0,
+          191.0
+        ],
+        [
+          183.0,
+          192.0
+        ],
+        [
+          183.0,
+          193.0
+        ],
+        [
+          183.0,
+          194.0
+        ],
+        [
+          183.0,
+          195.0
+        ],
+        [
+          183.0,
+          196.0
+        ],
+        [
+          183.0,
+          197.0
+        ],
+        [
+          183.0,
+          198.0
+        ],
+        [
+          183.0,
+          199.0
+        ],
+        [
+          183.0,
+          200.0
+        ],
+        [
+          183.0,
+          201.0
+        ],
+        [
+          183.0,
+          202.0
+        ],
+        [
+          183.0,
+          203.0
+        ],
+        [
+          183.0,
+          204.0
+        ],
+        [
+          183.0,
+          205.0
+        ],
+        [
+          183.0,
+          206.0
+        ],
+        [
+          183.0,
+          207.0
+        ],
+        [
+          183.0,
+          208.0
+        ]
+      ]
+    },
+    {
+      "id": 42,
+      "nodes": [
+        16,
+        35
+      ],
+      "points": [
+        [
+          94.0,
+          251.0
+        ],
+        [
+          94.0,
+          250.0
+        ],
+        [
+          94.0,
+          249.0
+        ],
+        [
+          94.0,
+          248.0
+        ],
+        [
+          94.0,
+          247.0
+        ],
+        [
+          94.0,
+          246.0
+        ],
+        [
+          94.0,
+          245.0
+        ],
+        [
+          94.0,
+          244.0
+        ],
+        [
+          94.0,
+          243.0
+        ],
+        [
+          94.0,
+          242.0
+        ],
+        [
+          94.0,
+          241.0
+        ],
+        [
+          94.0,
+          240.0
+        ],
+        [
+          94.0,
+          239.0
+        ],
+        [
+          94.0,
+          238.0
+        ],
+        [
+          94.0,
+          237.0
+        ],
+        [
+          94.0,
+          236.0
+        ],
+        [
+          94.0,
+          235.0
+        ],
+        [
+          94.0,
+          234.0
+        ],
+        [
+          94.0,
+          233.0
+        ],
+        [
+          94.0,
+          232.0
+        ],
+        [
+          94.0,
+          231.0
+        ],
+        [
+          94.0,
+          230.0
+        ],
+        [
+          94.0,
+          229.0
+        ],
+        [
+          94.0,
+          228.0
+        ],
+        [
+          94.0,
+          227.0
+        ],
+        [
+          94.0,
+          226.0
+        ],
+        [
+          94.0,
+          225.0
+        ]
+      ]
+    },
+    {
+      "id": 43,
+      "nodes": [
+        17,
+        61
+      ],
+      "points": [
+        [
+          365.0,
+          107.0
+        ],
+        [
+          364.0,
+          107.0
+        ],
+        [
+          363.0,
+          107.0
+        ],
+        [
+          362.0,
+          107.0
+        ],
+        [
+          361.0,
+          107.0
+        ],
+        [
+          360.0,
+          107.0
+        ],
+        [
+          359.0,
+          107.0
+        ],
+        [
+          358.0,
+          107.0
+        ],
+        [
+          357.0,
+          107.0
+        ],
+        [
+          356.0,
+          107.0
+        ],
+        [
+          355.0,
+          107.0
+        ],
+        [
+          354.0,
+          107.0
+        ],
+        [
+          353.0,
+          107.0
+        ],
+        [
+          352.0,
+          107.0
+        ],
+        [
+          351.0,
+          107.0
+        ],
+        [
+          350.0,
+          107.0
+        ],
+        [
+          349.0,
+          107.0
+        ],
+        [
+          348.0,
+          107.0
+        ],
+        [
+          347.0,
+          107.0
+        ],
+        [
+          346.0,
+          107.0
+        ],
+        [
+          345.0,
+          107.0
+        ],
+        [
+          344.0,
+          107.0
+        ],
+        [
+          343.0,
+          107.0
+        ],
+        [
+          342.0,
+          107.0
+        ],
+        [
+          341.0,
+          107.0
+        ],
+        [
+          340.0,
+          107.0
+        ],
+        [
+          339.0,
+          107.0
+        ],
+        [
+          338.0,
+          107.0
+        ],
+        [
+          337.0,
+          107.0
+        ],
+        [
+          336.0,
+          107.0
+        ],
+        [
+          335.0,
+          107.0
+        ],
+        [
+          334.0,
+          107.0
+        ],
+        [
+          333.0,
+          107.0
+        ],
+        [
+          332.0,
+          107.0
+        ],
+        [
+          331.0,
+          107.0
+        ],
+        [
+          330.0,
+          107.0
+        ],
+        [
+          329.0,
+          107.0
+        ]
+      ]
+    },
+    {
+      "id": 44,
+      "nodes": [
+        17,
+        64
+      ],
+      "points": [
+        [
+          365.0,
+          107.0
+        ],
+        [
+          365.0,
+          108.0
+        ],
+        [
+          365.0,
+          109.0
+        ],
+        [
+          365.0,
+          110.0
+        ],
+        [
+          365.0,
+          111.0
+        ],
+        [
+          365.0,
+          112.0
+        ],
+        [
+          365.0,
+          113.0
+        ],
+        [
+          365.0,
+          114.0
+        ],
+        [
+          365.0,
+          115.0
+        ],
+        [
+          365.0,
+          116.0
+        ],
+        [
+          365.0,
+          117.0
+        ],
+        [
+          365.0,
+          118.0
+        ],
+        [
+          365.0,
+          119.0
+        ],
+        [
+          365.0,
+          120.0
+        ],
+        [
+          365.0,
+          121.0
+        ],
+        [
+          365.0,
+          122.0
+        ],
+        [
+          365.0,
+          123.0
+        ],
+        [
+          365.0,
+          124.0
+        ],
+        [
+          365.0,
+          125.0
+        ],
+        [
+          365.0,
+          126.0
+        ],
+        [
+          365.0,
+          127.0
+        ],
+        [
+          365.0,
+          128.0
+        ],
+        [
+          365.0,
+          129.0
+        ],
+        [
+          365.0,
+          130.0
+        ],
+        [
+          365.0,
+          131.0
+        ],
+        [
+          365.0,
+          132.0
+        ],
+        [
+          365.0,
+          133.0
+        ],
+        [
+          365.0,
+          134.0
+        ],
+        [
+          365.0,
+          135.0
+        ],
+        [
+          365.0,
+          136.0
+        ],
+        [
+          365.0,
+          137.0
+        ],
+        [
+          365.0,
+          138.0
+        ],
+        [
+          365.0,
+          139.0
+        ],
+        [
+          365.0,
+          140.0
+        ],
+        [
+          365.0,
+          141.0
+        ],
+        [
+          365.0,
+          142.0
+        ],
+        [
+          365.0,
+          143.0
+        ],
+        [
+          365.0,
+          144.0
+        ],
+        [
+          365.0,
+          145.0
+        ],
+        [
+          365.0,
+          146.0
+        ],
+        [
+          365.0,
+          147.0
+        ],
+        [
+          365.0,
+          148.0
+        ],
+        [
+          365.0,
+          149.0
+        ],
+        [
+          365.0,
+          150.0
+        ],
+        [
+          365.0,
+          151.0
+        ]
+      ]
+    },
+    {
+      "id": 45,
+      "nodes": [
+        17,
+        66
+      ],
+      "points": [
+        [
+          365.0,
+          107.0
+        ],
+        [
+          366.0,
+          107.0
+        ],
+        [
+          367.0,
+          107.0
+        ],
+        [
+          368.0,
+          107.0
+        ],
+        [
+          369.0,
+          107.0
+        ],
+        [
+          370.0,
+          107.0
+        ],
+        [
+          371.0,
+          107.0
+        ],
+        [
+          372.0,
+          107.0
+        ],
+        [
+          373.0,
+          107.0
+        ],
+        [
+          374.0,
+          107.0
+        ],
+        [
+          375.0,
+          107.0
+        ],
+        [
+          376.0,
+          107.0
+        ],
+        [
+          377.0,
+          106.0
+        ],
+        [
+          378.0,
+          106.0
+        ],
+        [
+          379.0,
+          106.0
+        ],
+        [
+          380.0,
+          106.0
+        ],
+        [
+          381.0,
+          106.0
+        ],
+        [
+          382.0,
+          106.0
+        ],
+        [
+          383.0,
+          106.0
+        ],
+        [
+          384.0,
+          106.0
+        ],
+        [
+          385.0,
+          106.0
+        ],
+        [
+          386.0,
+          106.0
+        ]
+      ]
+    },
+    {
+      "id": 46,
+      "nodes": [
+        18,
+        56
+      ],
+      "points": [
+        [
+          290.0,
+          107.0
+        ],
+        [
+          290.0,
+          106.0
+        ],
+        [
+          290.0,
+          105.0
+        ],
+        [
+          290.0,
+          104.0
+        ],
+        [
+          290.0,
+          103.0
+        ],
+        [
+          290.0,
+          102.0
+        ],
+        [
+          290.0,
+          101.0
+        ],
+        [
+          290.0,
+          100.0
+        ],
+        [
+          290.0,
+          99.0
+        ]
+      ]
+    },
+    {
+      "id": 47,
+      "nodes": [
+        18,
+        54
+      ],
+      "points": [
+        [
+          290.0,
+          107.0
+        ],
+        [
+          290.0,
+          108.0
+        ],
+        [
+          289.0,
+          109.0
+        ],
+        [
+          289.0,
+          110.0
+        ],
+        [
+          289.0,
+          111.0
+        ],
+        [
+          289.0,
+          112.0
+        ],
+        [
+          289.0,
+          113.0
+        ],
+        [
+          289.0,
+          114.0
+        ],
+        [
+          289.0,
+          115.0
+        ],
+        [
+          289.0,
+          116.0
+        ],
+        [
+          289.0,
+          117.0
+        ],
+        [
+          289.0,
+          118.0
+        ],
+        [
+          289.0,
+          119.0
+        ],
+        [
+          289.0,
+          120.0
+        ],
+        [
+          289.0,
+          121.0
+        ],
+        [
+          289.0,
+          122.0
+        ]
+      ]
+    },
+    {
+      "id": 48,
+      "nodes": [
+        18,
+        60
+      ],
+      "points": [
+        [
+          290.0,
+          107.0
+        ],
+        [
+          291.0,
+          107.0
+        ],
+        [
+          292.0,
+          107.0
+        ],
+        [
+          293.0,
+          107.0
+        ],
+        [
+          294.0,
+          107.0
+        ],
+        [
+          295.0,
+          107.0
+        ],
+        [
+          296.0,
+          107.0
+        ],
+        [
+          297.0,
+          107.0
+        ],
+        [
+          298.0,
+          107.0
+        ],
+        [
+          299.0,
+          107.0
+        ],
+        [
+          300.0,
+          107.0
+        ],
+        [
+          301.0,
+          107.0
+        ],
+        [
+          302.0,
+          107.0
+        ],
+        [
+          303.0,
+          107.0
+        ],
+        [
+          304.0,
+          107.0
+        ],
+        [
+          305.0,
+          107.0
+        ],
+        [
+          306.0,
+          107.0
+        ],
+        [
+          307.0,
+          107.0
+        ],
+        [
+          308.0,
+          107.0
+        ],
+        [
+          309.0,
+          107.0
+        ],
+        [
+          310.0,
+          107.0
+        ],
+        [
+          311.0,
+          107.0
+        ],
+        [
+          312.0,
+          107.0
+        ],
+        [
+          313.0,
+          107.0
+        ],
+        [
+          314.0,
+          107.0
+        ],
+        [
+          315.0,
+          107.0
+        ],
+        [
+          316.0,
+          107.0
+        ],
+        [
+          317.0,
+          107.0
+        ]
+      ]
+    },
+    {
+      "id": 49,
+      "nodes": [
+        19,
+        31
+      ],
+      "points": [
+        [
+          94.0,
+          144.0
+        ],
+        [
+          93.0,
+          144.0
+        ],
+        [
+          92.0,
+          144.0
+        ],
+        [
+          91.0,
+          144.0
+        ],
+        [
+          90.0,
+          144.0
+        ],
+        [
+          89.0,
+          144.0
+        ],
+        [
+          88.0,
+          144.0
+        ],
+        [
+          87.0,
+          144.0
+        ],
+        [
+          86.0,
+          144.0
+        ],
+        [
+          85.0,
+          144.0
+        ],
+        [
+          84.0,
+          144.0
+        ],
+        [
+          83.0,
+          144.0
+        ],
+        [
+          82.0,
+          144.0
+        ],
+        [
+          81.0,
+          144.0
+        ],
+        [
+          80.0,
+          144.0
+        ],
+        [
+          79.0,
+          144.0
+        ],
+        [
+          78.0,
+          144.0
+        ],
+        [
+          77.0,
+          144.0
+        ],
+        [
+          76.0,
+          144.0
+        ],
+        [
+          75.0,
+          144.0
+        ],
+        [
+          74.0,
+          144.0
+        ]
+      ]
+    },
+    {
+      "id": 50,
+      "nodes": [
+        19,
+        33
+      ],
+      "points": [
+        [
+          94.0,
+          144.0
+        ],
+        [
+          94.0,
+          143.0
+        ],
+        [
+          94.0,
+          142.0
+        ],
+        [
+          94.0,
+          141.0
+        ],
+        [
+          94.0,
+          140.0
+        ],
+        [
+          94.0,
+          139.0
+        ],
+        [
+          94.0,
+          138.0
+        ],
+        [
+          94.0,
+          137.0
+        ],
+        [
+          94.0,
+          136.0
+        ],
+        [
+          94.0,
+          135.0
+        ],
+        [
+          94.0,
+          134.0
+        ],
+        [
+          94.0,
+          133.0
+        ],
+        [
+          94.0,
+          132.0
+        ],
+        [
+          94.0,
+          131.0
+        ],
+        [
+          94.0,
+          130.0
+        ],
+        [
+          94.0,
+          129.0
+        ],
+        [
+          94.0,
+          128.0
+        ],
+        [
+          94.0,
+          127.0
+        ],
+        [
+          94.0,
+          126.0
+        ],
+        [
+          94.0,
+          125.0
+        ],
+        [
+          94.0,
+          124.0
+        ],
+        [
+          94.0,
+          123.0
+        ],
+        [
+          94.0,
+          122.0
+        ],
+        [
+          94.0,
+          121.0
+        ],
+        [
+          94.0,
+          120.0
+        ],
+        [
+          94.0,
+          119.0
+        ],
+        [
+          94.0,
+          118.0
+        ]
+      ]
+    },
+    {
+      "id": 51,
+      "nodes": [
+        19,
+        34
+      ],
+      "points": [
+        [
+          94.0,
+          144.0
+        ],
+        [
+          94.0,
+          145.0
+        ],
+        [
+          94.0,
+          146.0
+        ],
+        [
+          94.0,
+          147.0
+        ],
+        [
+          94.0,
+          148.0
+        ],
+        [
+          94.0,
+          149.0
+        ],
+        [
+          94.0,
+          150.0
+        ],
+        [
+          94.0,
+          151.0
+        ],
+        [
+          94.0,
+          152.0
+        ],
+        [
+          94.0,
+          153.0
+        ],
+        [
+          94.0,
+          154.0
+        ],
+        [
+          94.0,
+          155.0
+        ],
+        [
+          94.0,
+          156.0
+        ],
+        [
+          94.0,
+          157.0
+        ],
+        [
+          94.0,
+          158.0
+        ],
+        [
+          94.0,
+          159.0
+        ],
+        [
+          94.0,
+          160.0
+        ],
+        [
+          94.0,
+          161.0
+        ],
+        [
+          94.0,
+          162.0
+        ],
+        [
+          94.0,
+          163.0
+        ],
+        [
+          94.0,
+          164.0
+        ],
+        [
+          94.0,
+          165.0
+        ],
+        [
+          94.0,
+          166.0
+        ],
+        [
+          94.0,
+          167.0
+        ],
+        [
+          94.0,
+          168.0
+        ],
+        [
+          94.0,
+          169.0
+        ],
+        [
+          94.0,
+          170.0
+        ]
+      ]
+    },
+    {
+      "id": 52,
+      "nodes": [
+        19,
+        36
+      ],
+      "points": [
+        [
+          94.0,
+          144.0
+        ],
+        [
+          95.0,
+          144.0
+        ],
+        [
+          96.0,
+          144.0
+        ],
+        [
+          97.0,
+          144.0
+        ],
+        [
+          98.0,
+          144.0
+        ],
+        [
+          99.0,
+          144.0
+        ],
+        [
+          100.0,
+          144.0
+        ],
+        [
+          101.0,
+          144.0
+        ],
+        [
+          102.0,
+          144.0
+        ],
+        [
+          103.0,
+          144.0
+        ],
+        [
+          104.0,
+          144.0
+        ],
+        [
+          105.0,
+          144.0
+        ],
+        [
+          106.0,
+          144.0
+        ],
+        [
+          107.0,
+          144.0
+        ],
+        [
+          108.0,
+          144.0
+        ],
+        [
+          109.0,
+          144.0
+        ],
+        [
+          110.0,
+          144.0
+        ],
+        [
+          111.0,
+          144.0
+        ],
+        [
+          112.0,
+          144.0
+        ],
+        [
+          113.0,
+          144.0
+        ],
+        [
+          114.0,
+          144.0
+        ],
+        [
+          115.0,
+          144.0
+        ]
+      ]
+    },
+    {
+      "id": 53,
+      "nodes": [
+        20,
+        57
+      ],
+      "points": [
+        [
+          291.0,
+          179.0
+        ],
+        [
+          290.0,
+          178.0
+        ],
+        [
+          291.0,
+          177.0
+        ],
+        [
+          291.0,
+          176.0
+        ],
+        [
+          291.0,
+          175.0
+        ],
+        [
+          290.0,
+          174.0
+        ],
+        [
+          290.0,
+          173.0
+        ],
+        [
+          290.0,
+          172.0
+        ],
+        [
+          290.0,
+          171.0
+        ],
+        [
+          290.0,
+          170.0
+        ],
+        [
+          290.0,
+          169.0
+        ],
+        [
+          290.0,
+          168.0
+        ],
+        [
+          290.0,
+          167.0
+        ],
+        [
+          290.0,
+          166.0
+        ]
+      ]
+    },
+    {
+      "id": 54,
+      "nodes": [
+        20,
+        58
+      ],
+      "points": [
+        [
+          291.0,
+          179.0
+        ],
+        [
+          291.0,
+          180.0
+        ],
+        [
+          291.0,
+          181.0
+        ],
+        [
+          291.0,
+          182.0
+        ],
+        [
+          291.0,
+          183.0
+        ],
+        [
+          290.0,
+          184.0
+        ],
+        [
+          290.0,
+          185.0
+        ],
+        [
+          290.0,
+          186.0
+        ],
+        [
+          290.0,
+          187.0
+        ],
+        [
+          290.0,
+          188.0
+        ],
+        [
+          290.0,
+          189.0
+        ],
+        [
+          290.0,
+          190.0
+        ],
+        [
+          290.0,
+          191.0
+        ],
+        [
+          290.0,
+          192.0
+        ],
+        [
+          290.0,
+          193.0
+        ],
+        [
+          290.0,
+          194.0
+        ],
+        [
+          290.0,
+          195.0
+        ],
+        [
+          290.0,
+          196.0
+        ],
+        [
+          290.0,
+          197.0
+        ]
+      ]
+    },
+    {
+      "id": 55,
+      "nodes": [
+        20,
+        62
+      ],
+      "points": [
+        [
+          291.0,
+          179.0
+        ],
+        [
+          292.0,
+          179.0
+        ],
+        [
+          293.0,
+          179.0
+        ],
+        [
+          294.0,
+          179.0
+        ],
+        [
+          295.0,
+          179.0
+        ],
+        [
+          296.0,
+          179.0
+        ],
+        [
+          297.0,
+          179.0
+        ],
+        [
+          298.0,
+          179.0
+        ],
+        [
+          299.0,
+          179.0
+        ],
+        [
+          300.0,
+          179.0
+        ],
+        [
+          301.0,
+          179.0
+        ],
+        [
+          302.0,
+          179.0
+        ],
+        [
+          303.0,
+          179.0
+        ],
+        [
+          304.0,
+          179.0
+        ],
+        [
+          305.0,
+          179.0
+        ],
+        [
+          306.0,
+          179.0
+        ],
+        [
+          307.0,
+          179.0
+        ],
+        [
+          308.0,
+          179.0
+        ],
+        [
+          309.0,
+          179.0
+        ],
+        [
+          310.0,
+          179.0
+        ],
+        [
+          311.0,
+          179.0
+        ],
+        [
+          312.0,
+          179.0
+        ],
+        [
+          313.0,
+          179.0
+        ],
+        [
+          314.0,
+          179.0
+        ],
+        [
+          315.0,
+          179.0
+        ],
+        [
+          316.0,
+          179.0
+        ],
+        [
+          317.0,
+          179.0
+        ],
+        [
+          318.0,
+          179.0
+        ],
+        [
+          319.0,
+          179.0
+        ],
+        [
+          320.0,
+          179.0
+        ],
+        [
+          321.0,
+          179.0
+        ],
+        [
+          322.0,
+          179.0
+        ],
+        [
+          323.0,
+          179.0
+        ],
+        [
+          324.0,
+          179.0
+        ],
+        [
+          325.0,
+          179.0
+        ],
+        [
+          326.0,
+          179.0
+        ],
+        [
+          327.0,
+          179.0
+        ],
+        [
+          328.0,
+          179.0
+        ],
+        [
+          329.0,
+          179.0
+        ],
+        [
+          330.0,
+          180.0
+        ],
+        [
+          330.0,
+          181.0
+        ],
+        [
+          330.0,
+          182.0
+        ],
+        [
+          330.0,
+          183.0
+        ],
+        [
+          330.0,
+          184.0
+        ],
+        [
+          330.0,
+          185.0
+        ],
+        [
+          330.0,
+          186.0
+        ],
+        [
+          330.0,
+          187.0
+        ],
+        [
+          330.0,
+          188.0
+        ],
+        [
+          330.0,
+          189.0
+        ],
+        [
+          330.0,
+          190.0
+        ],
+        [
+          330.0,
+          191.0
+        ],
+        [
+          330.0,
+          192.0
+        ],
+        [
+          330.0,
+          193.0
+        ],
+        [
+          330.0,
+          194.0
+        ],
+        [
+          330.0,
+          195.0
+        ],
+        [
+          330.0,
+          196.0
+        ],
+        [
+          330.0,
+          197.0
+        ],
+        [
+          330.0,
+          198.0
+        ],
+        [
+          330.0,
+          199.0
+        ],
+        [
+          330.0,
+          200.0
+        ],
+        [
+          330.0,
+          201.0
+        ],
+        [
+          330.0,
+          202.0
+        ],
+        [
+          330.0,
+          203.0
+        ],
+        [
+          330.0,
+          204.0
+        ],
+        [
+          330.0,
+          205.0
+        ],
+        [
+          330.0,
+          206.0
+        ],
+        [
+          330.0,
+          207.0
+        ],
+        [
+          330.0,
+          208.0
+        ]
+      ]
+    },
+    {
+      "id": 56,
+      "nodes": [
+        21,
+        24
+      ],
+      "points": [
+        [
+          13.0,
+          211.0
+        ],
+        [
+          14.0,
+          211.0
+        ],
+        [
+          15.0,
+          211.0
+        ],
+        [
+          16.0,
+          211.0
+        ],
+        [
+          17.0,
+          211.0
+        ],
+        [
+          18.0,
+          211.0
+        ]
+      ]
+    },
+    {
+      "id": 57,
+      "nodes": [
+        22,
+        23
+      ],
+      "points": [
+        [
+          16.0,
+          187.0
+        ],
+        [
+          16.0,
+          186.0
+        ],
+        [
+          17.0,
+          185.0
+        ],
+        [
+          18.0,
+          185.0
+        ]
+      ]
+    },
+    {
+      "id": 58,
+      "nodes": [
+        27,
+        27
+      ],
+      "points": [
+        [
+          40.0,
+          198.0
+        ]
+      ]
+    },
+    {
+      "id": 59,
+      "nodes": [
+        28,
+        29
+      ],
+      "points": [
+        [
+          41.0,
+          195.0
+        ],
+        [
+          41.0,
+          196.0
+        ]
+      ]
+    },
+    {
+      "id": 60,
+      "nodes": [
+        68,
+        69
+      ],
+      "points": [
+        [
+          390.0,
+          113.0
+        ],
+        [
+          390.0,
+          114.0
+        ],
+        [
+          390.0,
+          115.0
+        ],
+        [
+          390.0,
+          116.0
+        ],
+        [
+          390.0,
+          117.0
+        ],
+        [
+          390.0,
+          118.0
+        ],
+        [
+          390.0,
+          119.0
+        ],
+        [
+          390.0,
+          120.0
+        ],
+        [
+          390.0,
+          121.0
+        ],
+        [
+          390.0,
+          122.0
+        ],
+        [
+          390.0,
+          123.0
+        ],
+        [
+          390.0,
+          124.0
+        ],
+        [
+          390.0,
+          125.0
+        ],
+        [
+          390.0,
+          126.0
+        ],
+        [
+          390.0,
+          127.0
+        ],
+        [
+          390.0,
+          128.0
+        ],
+        [
+          390.0,
+          129.0
+        ],
+        [
+          390.0,
+          130.0
+        ],
+        [
+          390.0,
+          131.0
+        ],
+        [
+          390.0,
+          132.0
+        ],
+        [
+          390.0,
+          133.0
+        ],
+        [
+          390.0,
+          134.0
+        ],
+        [
+          390.0,
+          135.0
+        ],
+        [
+          390.0,
+          136.0
+        ],
+        [
+          390.0,
+          137.0
+        ],
+        [
+          390.0,
+          138.0
+        ],
+        [
+          390.0,
+          139.0
+        ],
+        [
+          390.0,
+          140.0
+        ],
+        [
+          390.0,
+          141.0
+        ],
+        [
+          390.0,
+          142.0
+        ],
+        [
+          390.0,
+          143.0
+        ],
+        [
+          390.0,
+          144.0
+        ],
+        [
+          390.0,
+          145.0
+        ],
+        [
+          390.0,
+          146.0
+        ],
+        [
+          390.0,
+          147.0
+        ],
+        [
+          390.0,
+          148.0
+        ],
+        [
+          390.0,
+          149.0
+        ],
+        [
+          390.0,
+          150.0
+        ],
+        [
+          390.0,
+          151.0
+        ],
+        [
+          390.0,
+          152.0
+        ],
+        [
+          390.0,
+          153.0
+        ],
+        [
+          390.0,
+          154.0
+        ],
+        [
+          390.0,
+          155.0
+        ],
+        [
+          390.0,
+          156.0
+        ],
+        [
+          390.0,
+          157.0
+        ],
+        [
+          390.0,
+          158.0
+        ],
+        [
+          390.0,
+          159.0
+        ],
+        [
+          390.0,
+          160.0
+        ],
+        [
+          390.0,
+          161.0
+        ],
+        [
+          390.0,
+          162.0
+        ],
+        [
+          390.0,
+          163.0
+        ],
+        [
+          390.0,
+          164.0
+        ],
+        [
+          390.0,
+          165.0
+        ],
+        [
+          390.0,
+          166.0
+        ]
+      ]
+    },
+    {
+      "id": 61,
+      "nodes": [
+        70,
+        71
+      ],
+      "points": [
+        [
+          390.0,
+          192.0
+        ],
+        [
+          390.0,
+          193.0
+        ],
+        [
+          390.0,
+          194.0
+        ],
+        [
+          390.0,
+          195.0
+        ],
+        [
+          390.0,
+          196.0
+        ],
+        [
+          390.0,
+          197.0
+        ],
+        [
+          390.0,
+          198.0
+        ],
+        [
+          390.0,
+          199.0
+        ],
+        [
+          390.0,
+          200.0
+        ],
+        [
+          390.0,
+          201.0
+        ],
+        [
+          390.0,
+          202.0
+        ],
+        [
+          390.0,
+          203.0
+        ],
+        [
+          390.0,
+          204.0
+        ],
+        [
+          390.0,
+          205.0
+        ],
+        [
+          390.0,
+          206.0
+        ],
+        [
+          390.0,
+          207.0
+        ],
+        [
+          390.0,
+          208.0
+        ],
+        [
+          390.0,
+          209.0
+        ],
+        [
+          390.0,
+          210.0
+        ],
+        [
+          390.0,
+          211.0
+        ],
+        [
+          390.0,
+          212.0
+        ],
+        [
+          390.0,
+          213.0
+        ],
+        [
+          390.0,
+          214.0
+        ],
+        [
+          390.0,
+          215.0
+        ],
+        [
+          390.0,
+          216.0
+        ],
+        [
+          390.0,
+          217.0
+        ],
+        [
+          390.0,
+          218.0
+        ],
+        [
+          390.0,
+          219.0
+        ],
+        [
+          390.0,
+          220.0
+        ],
+        [
+          390.0,
+          221.0
+        ],
+        [
+          390.0,
+          222.0
+        ],
+        [
+          390.0,
+          223.0
+        ],
+        [
+          390.0,
+          224.0
+        ],
+        [
+          390.0,
+          225.0
+        ],
+        [
+          390.0,
+          226.0
+        ],
+        [
+          390.0,
+          227.0
+        ],
+        [
+          390.0,
+          228.0
+        ],
+        [
+          390.0,
+          229.0
+        ],
+        [
+          390.0,
+          230.0
+        ],
+        [
+          390.0,
+          231.0
+        ],
+        [
+          390.0,
+          232.0
+        ],
+        [
+          390.0,
+          233.0
+        ],
+        [
+          390.0,
+          234.0
+        ],
+        [
+          390.0,
+          235.0
+        ],
+        [
+          390.0,
+          236.0
+        ],
+        [
+          390.0,
+          237.0
+        ],
+        [
+          390.0,
+          238.0
+        ],
+        [
+          390.0,
+          239.0
+        ],
+        [
+          390.0,
+          240.0
+        ],
+        [
+          390.0,
+          241.0
+        ],
+        [
+          390.0,
+          242.0
+        ],
+        [
+          390.0,
+          243.0
+        ],
+        [
+          390.0,
+          244.0
+        ],
+        [
+          390.0,
+          245.0
+        ],
+        [
+          390.0,
+          246.0
+        ]
+      ]
+    },
+    {
+      "id": 62,
+      "nodes": [
+        73,
+        77
+      ],
+      "points": [
+        [
+          398.0,
+          106.0
+        ],
+        [
+          399.0,
+          107.0
+        ],
+        [
+          400.0,
+          107.0
+        ],
+        [
+          401.0,
+          107.0
+        ]
+      ]
+    }
+  ],
+  "pin_groups": [
+    {
+      "id": 0,
+      "paths": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        11,
+        12,
+        13,
+        17,
+        18,
+        25,
+        26,
+        27,
+        28,
+        32,
+        33,
+        38,
+        42
+      ],
+      "pins": [
+        "p3",
+        "p5",
+        "p7",
+        "p9",
+        "p11",
+        "p19",
+        "p30",
+        "p32",
+        "p36",
+        "p39"
+      ]
+    },
+    {
+      "id": 1,
+      "paths": [
+        3
+      ],
+      "pins": []
+    },
+    {
+      "id": 2,
+      "paths": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        23,
+        24
+      ],
+      "pins": [
+        "p0",
+        "p12",
+        "p14",
+        "p16",
+        "p37"
+      ]
+    },
+    {
+      "id": 3,
+      "paths": [
+        14
+      ],
+      "pins": []
+    },
+    {
+      "id": 4,
+      "paths": [
+        15,
+        16
+      ],
+      "pins": [
+        "p8",
+        "p25"
+      ]
+    },
+    {
+      "id": 5,
+      "paths": [
+        19,
+        22
+      ],
+      "pins": [
+        "p22",
+        "p28"
+      ]
+    },
+    {
+      "id": 6,
+      "paths": [
+        20,
+        21
+      ],
+      "pins": [
+        "p6",
+        "p13"
+      ]
+    },
+    {
+      "id": 7,
+      "paths": [
+        29,
+        30,
+        31
+      ],
+      "pins": [
+        "p17",
+        "p23",
+        "p33"
+      ]
+    },
+    {
+      "id": 8,
+      "paths": [
+        34,
+        37
+      ],
+      "pins": []
+    },
+    {
+      "id": 9,
+      "paths": [
+        35,
+        36
+      ],
+      "pins": []
+    },
+    {
+      "id": 10,
+      "paths": [
+        39,
+        40,
+        41
+      ],
+      "pins": [
+        "p10",
+        "p29",
+        "p34"
+      ]
+    },
+    {
+      "id": 11,
+      "paths": [
+        43,
+        44,
+        45
+      ],
+      "pins": [
+        "p18",
+        "p20",
+        "p41"
+      ]
+    },
+    {
+      "id": 12,
+      "paths": [
+        46,
+        47,
+        48
+      ],
+      "pins": [
+        "p15",
+        "p21",
+        "p26"
+      ]
+    },
+    {
+      "id": 13,
+      "paths": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "pins": [
+        "p1",
+        "p4",
+        "p24",
+        "p35"
+      ]
+    },
+    {
+      "id": 14,
+      "paths": [
+        53,
+        54,
+        55
+      ],
+      "pins": [
+        "p2",
+        "p27",
+        "p31"
+      ]
+    },
+    {
+      "id": 15,
+      "paths": [
+        56
+      ],
+      "pins": []
+    },
+    {
+      "id": 16,
+      "paths": [
+        57
+      ],
+      "pins": []
+    },
+    {
+      "id": 17,
+      "paths": [
+        58
+      ],
+      "pins": []
+    },
+    {
+      "id": 18,
+      "paths": [
+        59
+      ],
+      "pins": []
+    },
+    {
+      "id": 19,
+      "paths": [
+        60
+      ],
+      "pins": [
+        "p40"
+      ]
+    },
+    {
+      "id": 20,
+      "paths": [
+        61
+      ],
+      "pins": [
+        "p38"
+      ]
+    },
+    {
+      "id": 21,
+      "paths": [
+        62
+      ],
+      "pins": []
+    }
+  ],
+  "crossings": [
+    {
+      "point": [
+        241.0,
+        251.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        0,
+        1,
+        2
+      ],
+      "joined_path_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "point": [
+        24.0,
+        250.0
+      ],
+      "decision": "pass_through",
+      "uncertain": true,
+      "center_to_arm_radius": 1.0,
+      "curved_symbol": false,
+      "arm_paths": [
+        3,
+        3,
+        4,
+        5
+      ],
+      "joined_path_pairs": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "point": [
+        241.0,
+        37.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        6,
+        7,
+        8
+      ],
+      "joined_path_pairs": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "point": [
+        190.0,
+        37.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.0,
+      "curved_symbol": false,
+      "arm_paths": [
+        6,
+        9,
+        10
+      ],
+      "joined_path_pairs": [
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ]
+    },
+    {
+      "point": [
+        183.0,
+        251.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        11,
+        12,
+        13
+      ],
+      "joined_path_pairs": [
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ]
+      ]
+    },
+    {
+      "point": [
+        23.0,
+        146.0
+      ],
+      "decision": "pass_through",
+      "uncertain": true,
+      "center_to_arm_radius": 1.0,
+      "curved_symbol": false,
+      "arm_paths": [
+        14,
+        14,
+        15,
+        16
+      ],
+      "joined_path_pairs": [
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          16
+        ]
+      ]
+    },
+    {
+      "point": [
+        143.0,
+        251.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 1.4,
+      "curved_symbol": false,
+      "arm_paths": [
+        11,
+        17,
+        18
+      ],
+      "joined_path_pairs": [
+        [
+          11,
+          17
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          17,
+          18
+        ]
+      ]
+    },
+    {
+      "point": [
+        240.0,
+        144.0
+      ],
+      "decision": "pass_through",
+      "uncertain": true,
+      "center_to_arm_radius": 1.4,
+      "curved_symbol": false,
+      "arm_paths": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "joined_path_pairs": [
+        [
+          19,
+          22
+        ],
+        [
+          20,
+          21
+        ]
+      ]
+    },
+    {
+      "point": [
+        143.0,
+        37.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.0,
+      "curved_symbol": false,
+      "arm_paths": [
+        9,
+        23,
+        24
+      ],
+      "joined_path_pairs": [
+        [
+          9,
+          23
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          23,
+          24
+        ]
+      ]
+    },
+    {
+      "point": [
+        330.0,
+        251.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        25,
+        26,
+        27
+      ],
+      "joined_path_pairs": [
+        [
+          25,
+          26
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          26,
+          27
+        ]
+      ]
+    },
+    {
+      "point": [
+        211.0,
+        251.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        0,
+        13,
+        28
+      ],
+      "joined_path_pairs": [
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          28
+        ],
+        [
+          13,
+          28
+        ]
+      ]
+    },
+    {
+      "point": [
+        143.0,
+        107.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 1.4,
+      "curved_symbol": false,
+      "arm_paths": [
+        29,
+        30,
+        31
+      ],
+      "joined_path_pairs": [
+        [
+          29,
+          30
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          30,
+          31
+        ]
+      ]
+    },
+    {
+      "point": [
+        365.0,
+        251.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        27,
+        32,
+        33
+      ],
+      "joined_path_pairs": [
+        [
+          27,
+          32
+        ],
+        [
+          27,
+          33
+        ],
+        [
+          32,
+          33
+        ]
+      ]
+    },
+    {
+      "point": [
+        398.0,
+        251.0
+      ],
+      "decision": "pass_through",
+      "uncertain": true,
+      "center_to_arm_radius": 1.4,
+      "curved_symbol": false,
+      "arm_paths": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "joined_path_pairs": [
+        [
+          34,
+          37
+        ],
+        [
+          35,
+          36
+        ]
+      ]
+    },
+    {
+      "point": [
+        290.0,
+        251.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        2,
+        25,
+        38
+      ],
+      "joined_path_pairs": [
+        [
+          2,
+          25
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          25,
+          38
+        ]
+      ]
+    },
+    {
+      "point": [
+        144.0,
+        179.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        39,
+        40,
+        41
+      ],
+      "joined_path_pairs": [
+        [
+          39,
+          40
+        ],
+        [
+          39,
+          41
+        ],
+        [
+          40,
+          41
+        ]
+      ]
+    },
+    {
+      "point": [
+        94.0,
+        251.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        5,
+        17,
+        42
+      ],
+      "joined_path_pairs": [
+        [
+          5,
+          17
+        ],
+        [
+          5,
+          42
+        ],
+        [
+          17,
+          42
+        ]
+      ]
+    },
+    {
+      "point": [
+        365.0,
+        107.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 2.0,
+      "curved_symbol": false,
+      "arm_paths": [
+        43,
+        44,
+        45
+      ],
+      "joined_path_pairs": [
+        [
+          43,
+          44
+        ],
+        [
+          43,
+          45
+        ],
+        [
+          44,
+          45
+        ]
+      ]
+    },
+    {
+      "point": [
+        290.0,
+        107.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 1.4,
+      "curved_symbol": false,
+      "arm_paths": [
+        46,
+        47,
+        48
+      ],
+      "joined_path_pairs": [
+        [
+          46,
+          47
+        ],
+        [
+          46,
+          48
+        ],
+        [
+          47,
+          48
+        ]
+      ]
+    },
+    {
+      "point": [
+        94.0,
+        144.0
+      ],
+      "decision": "join",
+      "uncertain": true,
+      "center_to_arm_radius": 2.197,
+      "curved_symbol": false,
+      "arm_paths": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "joined_path_pairs": [
+        [
+          49,
+          50
+        ],
+        [
+          49,
+          51
+        ],
+        [
+          49,
+          52
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          50,
+          52
+        ],
+        [
+          51,
+          52
+        ]
+      ]
+    },
+    {
+      "point": [
+        291.0,
+        179.0
+      ],
+      "decision": "join",
+      "uncertain": false,
+      "center_to_arm_radius": 1.4,
+      "curved_symbol": false,
+      "arm_paths": [
+        53,
+        54,
+        55
+      ],
+      "joined_path_pairs": [
+        [
+          53,
+          54
+        ],
+        [
+          53,
+          55
+        ],
+        [
+          54,
+          55
+        ]
+      ]
+    }
+  ],
+  "simulator_export": {
+    "parts": {
+      "c0": {
+        "id": "R1",
+        "label": "R1",
+        "pins": {
+          "p0": "R1.a",
+          "p1": "R1.b"
+        }
+      },
+      "c1": {
+        "id": "R3",
+        "label": "RE",
+        "pins": {
+          "p2": "R3.a",
+          "p3": "R3.b"
+        }
+      },
+      "c2": {
+        "id": "R2",
+        "label": "R2",
+        "pins": {
+          "p4": "R2.a",
+          "p5": "R2.b"
+        }
+      },
+      "c3": {
+        "id": "R4",
+        "label": "R2",
+        "pins": {
+          "p6": "R4.a",
+          "p7": "R4.b"
+        }
+      },
+      "c4": {
+        "id": "V1",
+        "label": "V1",
+        "pins": {
+          "p8": "V1.b",
+          "p9": "V1.a"
+        }
+      },
+      "c5": {
+        "id": "R5",
+        "label": "RE",
+        "pins": {
+          "p10": "R5.a",
+          "p11": "R5.b"
+        }
+      },
+      "c6": {
+        "id": "R6",
+        "label": "R1",
+        "pins": {
+          "p12": "R6.a",
+          "p13": "R6.b"
+        }
+      },
+      "c7": {
+        "id": "R7",
+        "label": "Rc",
+        "pins": {
+          "p14": "R7.a",
+          "p15": "R7.b"
+        }
+      },
+      "c8": {
+        "id": "R8",
+        "label": "Rc",
+        "pins": {
+          "p16": "R8.a",
+          "p17": "R8.b"
+        }
+      },
+      "c9": {
+        "id": "R9",
+        "label": "RL",
+        "pins": {
+          "p18": "R9.a",
+          "p19": "R9.b"
+        }
+      },
+      "c10": {
+        "id": "C1",
+        "label": "Cc",
+        "pins": {
+          "p20": "C1.b",
+          "p21": "C1.a"
+        }
+      },
+      "c11": {
+        "id": "C2",
+        "label": "cc",
+        "pins": {
+          "p22": "C2.b",
+          "p23": "C2.a"
+        }
+      },
+      "c12": {
+        "id": "C3",
+        "label": "Cin",
+        "pins": {
+          "p24": "C3.b",
+          "p25": "C3.a"
+        }
+      },
+      "c13": {
+        "id": "Q2",
+        "label": "Q2",
+        "pins": {
+          "p26": "Q2.c",
+          "p27": "Q2.e",
+          "p28": "Q2.b"
+        }
+      },
+      "c14": {
+        "id": "C4",
+        "label": "Ce",
+        "pins": {
+          "p29": "C4.a",
+          "p30": "C4.b"
+        }
+      },
+      "c15": {
+        "id": "C5",
+        "label": "CE",
+        "pins": {
+          "p31": "C5.a",
+          "p32": "C5.b"
+        }
+      },
+      "c16": {
+        "id": "Q1",
+        "label": "Q1",
+        "pins": {
+          "p33": "Q1.c",
+          "p34": "Q1.e",
+          "p35": "Q1.b"
+        }
+      },
+      "c17": {
+        "id": "G1",
+        "label": "G1",
+        "pins": {
+          "p36": "G1.a"
+        }
+      },
+      "c19": {
+        "id": "V2",
+        "label": "Vcc",
+        "pins": {
+          "p37": "V2.a"
+        }
+      },
+      "c20": {
+        "id": "J1",
+        "label": "Vout return",
+        "pins": {
+          "p38": "J1",
+          "p39": "J1"
+        }
+      },
+      "c21": {
+        "id": "J2",
+        "label": "Vout",
+        "pins": {
+          "p40": "J2",
+          "p41": "J2"
+        }
+      }
+    },
+    "assumptions": [
+      "R1 uses simulator default value 1000.",
+      "R3 uses simulator default value 1000.",
+      "R2 uses simulator default value 1000.",
+      "R4 uses simulator default value 1000.",
+      "V1 uses simulator default value 5.",
+      "R5 uses simulator default value 1000.",
+      "R6 uses simulator default value 1000.",
+      "R7 uses simulator default value 1000.",
+      "R8 uses simulator default value 1000.",
+      "R9 uses simulator default value 1000.",
+      "C1 uses simulator default value 1e-06.",
+      "C2 uses simulator default value 1e-06.",
+      "C3 uses simulator default value 1e-06.",
+      "Q2 uses simulator default value 100.",
+      "C4 uses simulator default value 1e-06.",
+      "C5 uses simulator default value 1e-06.",
+      "Q1 uses simulator default value 100.",
+      "Vcc represented by V2, 5 V DC relative to ground."
+    ]
+  }
+}

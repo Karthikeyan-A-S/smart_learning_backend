@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "name": "image",
+  "parts": [
+    {
+      "id": "R1",
+      "k": "R",
+      "value": 1000.0,
+      "rotation": 0,
+      "x": 198,
+      "y": 41
+    },
+    {
+      "id": "G1",
+      "k": "G",
+      "value": 0,
+      "rotation": 0,
+      "x": 310,
+      "y": 260
+    },
+    {
+      "id": "D1",
+      "k": "Zener",
+      "value": 9.1,
+      "rotation": 0,
+      "x": 412,
+      "y": 108
+    },
+    {
+      "id": "V1",
+      "k": "V",
+      "value": 0,
+      "rotation": 0,
+      "x": 105,
+      "y": 110,
+      "bias": 0.0
+    },
+    {
+      "id": "V2",
+      "k": "V",
+      "value": 0,
+      "rotation": 270,
+      "x": 343,
+      "y": 40
+    }
+  ],
+  "wires": [
+    [
+      "R1.b",
+      "V2.a"
+    ],
+    [
+      "R1.a",
+      "V1.a"
+    ],
+    [
+      "G1.a",
+      "D1.k"
+    ],
+    [
+      "G1.a",
+      "V1.b"
+    ],
+    [
+      "D1.a",
+      "V2.b"
+    ]
+  ],
+  "junctions": [],
+  "probe": "D1.a",
+  "duration": 0.005,
+  "acSource": "V1",
+  "dcSource": "V1",
+  "currents": [
+    "V2"
+  ]
+}

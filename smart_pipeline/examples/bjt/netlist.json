@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "name": "bjt",
+  "parts": [
+    {
+      "id": "Q1",
+      "k": "NPN",
+      "value": 100,
+      "rotation": 0,
+      "x": 298,
+      "y": 79
+    },
+    {
+      "id": "R1",
+      "k": "R",
+      "value": 1000.0,
+      "rotation": 0,
+      "x": 462,
+      "y": 40
+    },
+    {
+      "id": "R2",
+      "k": "R",
+      "value": 1000.0,
+      "rotation": 0,
+      "x": 153,
+      "y": 40
+    },
+    {
+      "id": "G1",
+      "k": "G",
+      "value": 0,
+      "rotation": 0,
+      "x": 308,
+      "y": 260
+    },
+    {
+      "id": "V1",
+      "k": "V",
+      "value": 0,
+      "rotation": 0,
+      "x": 105,
+      "y": 142,
+      "bias": 0.0
+    },
+    {
+      "id": "V2",
+      "k": "V",
+      "value": 0,
+      "rotation": 0,
+      "x": 510,
+      "y": 137,
+      "bias": 0.0
+    },
+    {
+      "id": "V3",
+      "k": "V",
+      "value": 0,
+      "rotation": 270,
+      "x": 213,
+      "y": 40
+    },
+    {
+      "id": "V4",
+      "k": "V",
+      "value": 0,
+      "rotation": 90,
+      "x": 404,
+      "y": 40
+    }
+  ],
+  "wires": [
+    [
+      "Q1.c",
+      "V4.b"
+    ],
+    [
+      "Q1.e",
+      "G1.a"
+    ],
+    [
+      "G1.a",
+      "V1.b"
+    ],
+    [
+      "G1.a",
+      "V2.b"
+    ],
+    [
+      "Q1.b",
+      "V3.b"
+    ],
+    [
+      "R1.b",
+      "V2.a"
+    ],
+    [
+      "R1.a",
+      "V4.a"
+    ],
+    [
+      "R2.b",
+      "V3.a"
+    ],
+    [
+      "R2.a",
+      "V1.a"
+    ]
+  ],
+  "junctions": [],
+  "probe": "Q1.c",
+  "duration": 0.005,
+  "acSource": "V2",
+  "dcSource": "V2",
+  "currents": [
+    "V3",
+    "V4"
+  ]
+}

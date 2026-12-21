@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "circuit-lab": {
+      "command": "D:\\smart_learning\\backend\\.mcp-venv\\Scripts\\python.exe",
+      "args": [
+        "-B",
+        "D:\\smart_learning\\backend\\mcp_server.py"
+      ]
+    }
+  }
+}

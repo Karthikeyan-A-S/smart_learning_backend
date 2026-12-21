@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "source": "D:\\smart_learning\\smart_pipeline\\examples\\stroke-r1.png",
+  "coordinates": "original image pixels, x/y",
+  "original_size": [
+    165,
+    100
+  ],
+  "working_size": [
+    165,
+    100
+  ],
+  "original_to_working": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      -0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "preprocessing": [],
+  "ocr_engine": "craft-parseq",
+  "texts": [
+    {
+      "text": "R1",
+      "confidence": 0.9990382790565491,
+      "uncertain": false,
+      "polygon": [
+        [
+          42.667,
+          22.667
+        ],
+        [
+          97.333,
+          22.667
+        ],
+        [
+          97.333,
+          74.667
+        ],
+        [
+          42.667,
+          74.667
+        ]
+      ],
+      "bbox": [
+        42.667,
+        22.667,
+        97.333,
+        74.667
+      ]
+    }
+  ],
+  "components": [],
+  "pins": [],
+  "paths": [],
+  "pin_groups": [],
+  "crossings": []
+}
