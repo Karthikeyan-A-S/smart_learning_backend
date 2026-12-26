@@ -1,5 +1,7 @@
 # Smart Learning backend
 
+See [Circuit v1 JSON templates](NETLIST_README.md) for the interactive diode lesson, RC circuit and amplifier.
+
 ## Classroom application
 
 From this configured Windows workspace, run `backend\.venv\Scripts\python.exe backend\serve.py` at the workspace root. Open http://127.0.0.1:5175. The server serves only the built frontend and the API. Rebuild from frontend with `npm.cmd run build` after client changes. Stop the development servers before using this port.

@@ -71,6 +71,35 @@ Use this minimal **RC charging circuit** template as a starting point for import
 
 ---
 
+### How it works — forward-biased diode
+
+Copy this complete Workbench JSON example. The compiler resolves connected pins into SPICE nodes and adds the silicon model. The simulator runs that generated deck. A raw SPICE deck cannot be imported as Circuit v1 JSON.
+
+```json
+{
+  "version": 1,
+  "name": "Forward-biased silicon diode",
+  "parts": [
+    { "id": "V1", "k": "V", "value": 0, "bias": 5, "rotation": 0, "x": 190, "y": 150 },
+    { "id": "R1", "k": "R", "value": 1000, "rotation": 0, "x": 330, "y": 80 },
+    { "id": "D1", "k": "Silicon", "value": 1, "rotation": 0, "x": 470, "y": 150 },
+    { "id": "G1", "k": "G", "value": 0, "rotation": 0, "x": 330, "y": 230 }
+  ],
+  "wires": [
+    ["V1.a", "R1.a"],
+    ["R1.b", "D1.a"],
+    ["D1.k", "G1.a"],
+    ["V1.b", "G1.a"]
+  ],
+  "probe": "D1.a",
+  "duration": 0.005
+}
+```
+
+V1 has a constant 5 V bias and zero step amplitude. N1 connects V1.a to R1.a. N2 connects R1.b to the anode D1.a. The cathode D1.k returns through ground to V1.b. D1's value is an area multiplier. The probe measures volts at N2 relative to ground.
+
+The tour sweeps V1 from 0 to 5 V in 0.05 V steps. To compare a Workbench reading at one step, set the source bias to that voltage and use the same resistance. The current in amperes equals (bias − probe voltage) / resistance in ohms. A missing return, a pin named D1.b instead of D1.k or a short across V1 needs correction. A successful solve alone cannot confirm that a drawing was traced faithfully.
+
 ## 2. Top-Level Fields
 
 | Field | Type | Required | Constraints / Notes |
