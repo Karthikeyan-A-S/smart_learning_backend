@@ -1,5 +1,33 @@
 # Smart Learning backend
 
+The backend extracts experiments from PDF manuals, identifies components and traces wires. It produces a netlist, a list of parts and electrical connections that the simulator can use. Teachers can review uncertain results before publishing a lesson.
+
+[See the classroom screens](https://github.com/Karthikeyan-A-S/smart_learning_frontend#inside-the-classroom) · [Try the standalone simulator](https://karthikeyan-a-s.github.io/fluxbench/)
+
+## How a diagram becomes a circuit
+
+These three screens come from the app’s **How it works** walkthrough. They illustrate the processing stages using a sample diode experiment.
+
+**1. Separate the inputs.** The instructions provide context for the lesson. The circuit image goes to the recognition pipeline, and the printed graph stays available for comparison.
+
+![Sample manual split into instructions, a circuit diagram and a reference graph](docs/screenshots/split.png)
+
+**2. Identify components.** OCR reads labels and values. YOLO locates the voltage source, resistor, diode and ground so the system can check their orientation.
+
+![Walkthrough showing four detected components and their individual crops](docs/screenshots/detect.png)
+
+**3. Trace the connections.** A crossing can represent two separate wires. The pipeline traces paths between pins and checks for junctions before exporting the connections.
+
+![Wire tracing walkthrough showing how a bridge keeps two crossing wires separate](docs/screenshots/trace.png)
+
+## Sample output from the pipeline
+
+Compare the [original transistor circuit](smart_pipeline/examples/bjt/original.png) with the output below. Colored lines mark connected wires, and gold dots mark component pins. Follow the transistor’s emitter down to the shared ground connection.
+
+![Transistor circuit with detected components, pin positions and traced wires](smart_pipeline/examples/bjt/overlay.png)
+
+[View the exported netlist](smart_pipeline/examples/bjt/netlist.json) · [Explore the recognition code](smart_pipeline/)
+
 See [Circuit v1 JSON templates](NETLIST_README.md) for the interactive diode lesson, RC circuit and amplifier.
 
 ## Classroom application
