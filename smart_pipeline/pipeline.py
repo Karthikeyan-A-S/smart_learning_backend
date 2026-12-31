@@ -5,7 +5,6 @@ import math
 import os
 from pathlib import Path
 import shutil
-import sys
 from typing import TypedDict
 
 import cv2
@@ -25,9 +24,8 @@ from diodes import resolve_zener
 from reconcile import arbitrate
 
 HERE = Path(__file__).resolve().parent
-from model_paths import WORKSPACE, DETECTOR, ORIENTATION
+from model_paths import MODELS, DETECTOR, ORIENTATION
 
-sys.path.insert(0, str(WORKSPACE))
 from orientation_check import classify, OrientationNet
 
 
@@ -252,7 +250,7 @@ def build(detector_file, orientation_file, engine="craft-parseq"):
     unit_reader = RapidOCR(intra_op_num_threads=2, inter_op_num_threads=1)
     if engine == "craft-parseq":
         from reference_ocr import CraftParseq
-        reader = CraftParseq(HERE/".runtime")
+        reader = CraftParseq(MODELS)
     else:
         reader = unit_reader
     detector = YOLO(detector_file)

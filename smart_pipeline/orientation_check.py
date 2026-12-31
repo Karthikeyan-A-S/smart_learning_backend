@@ -1,6 +1,5 @@
 """Orientation V3 inference shared by tracing and interactive crop comparisons."""
 import base64
-import csv
 import io
 import json
 import sys
@@ -10,9 +9,8 @@ import numpy as np
 from PIL import Image, ImageOps
 import torch
 
-from model_paths import WORKSPACE, ORIENTATION
-sys.path.insert(0, str(WORKSPACE))
-from phase2.orientation_v3.download.orientation_v3.network import OrientationNet
+from model_paths import MODELS, ORIENTATION
+from orientation_net import OrientationNet
 
 
 def classify(crop, family, model, schema):
@@ -38,20 +36,17 @@ def preview(image):
 
 
 def references(family, states):
-    root = WORKSPACE/"phase2/orientation_v3"
     matches = {}
     try:
-        with (root/"test.csv").open(encoding="utf-8-sig") as stream:
-            for row in csv.DictReader(stream):
-                state = int(row["state_id"])
-                if row["class_name"]==family and state in states:
-                    matches.setdefault(state,row["file"])
-                    if len(matches)==len(states):
-                        break
-        with zipfile.ZipFile(root/"Orientation_29_v3.zip") as z:
-            return {k:preview(Image.open(io.BytesIO(z.read(path))).convert("RGB")) for k,path in matches.items()}
-    except (OSError,KeyError,zipfile.BadZipFile):
+        with zipfile.ZipFile(MODELS / "references.zip") as archive:
+            for state in states:
+                name = f"{family}/{state}.png"
+                if name in archive.namelist():
+                    with Image.open(io.BytesIO(archive.read(name))) as image:
+                        matches[state] = preview(image.convert("RGB"))
+    except (OSError, zipfile.BadZipFile):
         return {}
+    return matches
 
 
 @torch.inference_mode()

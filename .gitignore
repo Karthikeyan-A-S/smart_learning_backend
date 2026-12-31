@@ -4,3 +4,4 @@ data/
 __pycache__/
 
 .mcp-venv/
+!smart_pipeline/models/parseq/strhub/data/

@@ -20,6 +20,8 @@ These three screens come from the app’s **How it works** walkthrough. They ill
 
 ![Wire tracing walkthrough showing how a bridge keeps two crossing wires separate](docs/screenshots/trace.png)
 
+For a fresh clone, [install the recognition dependencies and verify the bundled models](smart_pipeline/README.md#set-up-another-checkout) before processing diagrams.
+
 ## Sample output from the pipeline
 
 Compare the [original transistor circuit](smart_pipeline/examples/bjt/original.png) with the output below. Colored lines mark connected wires, and gold dots mark component pins. Follow the transistor’s emitter down to the shared ground connection.

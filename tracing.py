@@ -5,7 +5,7 @@ from pathlib import Path
 import subprocess
 from tempfile import mkdtemp
 
-from smart_pipeline.model_paths import DETECTOR, ORIENTATION
+from smart_pipeline.model_paths import DETECTOR, MODELS, ORIENTATION
 
 ROOT = Path(__file__).resolve().parent
 
@@ -28,8 +28,8 @@ def trace(figure, folder, *, image_path=None):
     pipeline = ROOT / "smart_pipeline"
     python = pipeline / ".venv" / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
     required = [
-        python, pipeline / "pipeline.py", pipeline / ".runtime/parseq/strhub",
-        pipeline / ".runtime/parseq-bb5792a6.pt", pipeline / ".runtime/craft/craft_mlt_25k.pth",
+        python, pipeline / "pipeline.py", MODELS / "parseq/strhub",
+        MODELS / "parseq-bb5792a6.pt", MODELS / "craft/craft_mlt_25k.pth",
         DETECTOR, ORIENTATION,
     ]
     missing = next((p for p in required if not p.exists()), None)

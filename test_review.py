@@ -52,7 +52,7 @@ class ReviewTests(unittest.TestCase):
             self.assertEqual(res.status_code,422)
 
     def test_detection_policy(self):
-        schema = json.loads((jobs.ROOT.parent/"phase2/orientation_v3/schema.json").read_text())
+        schema = json.loads((jobs.ROOT/"smart_pipeline/models/schema.json").read_text())
         self.assertEqual(set(schema["classes"]), set(MIN_CONFIDENCE))
         def box(score, label="resistor"):
             return dict(id="c1", model_label=label, score=score, box=(0,0,10,10), polygon=[])

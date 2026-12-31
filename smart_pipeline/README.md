@@ -10,14 +10,9 @@ Use one raster image per invocation. Supply an exported page or diagram crop for
 
 ## Set up another checkout
 
-The default paths in `model_paths.py` are relative to the parent of the backend folder.
+The backend includes YOLO26m V5.0 A, Orientation V3, CRAFT and PARSeq checkpoints in `smart_pipeline/models`. The orientation preview uses 137 example crops, one per available class and state. Inference works without the training datasets. Compatible checkpoints can override the defaults with `--detector PATH --orientation PATH`.
 
-- YOLO26m V5.0 A uses `phase2/visual_v5_0/experiment_a/results/yolo26m_v50_a/weights/best.pt`.
-- Orientation V3 uses `phase2/orientation_v3/download/orientation_v3/best.pt` and the accompanying `network.py`.
-
-Use `--detector PATH --orientation PATH` for compatible checkpoints with matching class lists.
-
-With Python 3.12, Git, uv and network access for initial setup, run the following in a fresh checkout. The prepared environment in this workspace reuses Torch, torchvision, timm and the scientific stack from the sibling model-testing environment via a local .pth file. The dependency manifest lists the versions used. A fresh full install requires downloading those packages again.
+Install the Python 3.12 environment from the backend root and verify the bundled weights.
 
 ```powershell
 uv venv --python 3.12 smart_pipeline/.venv
@@ -25,7 +20,7 @@ uv pip install --python smart_pipeline/.venv/Scripts/python.exe -r smart_pipelin
 & .\smart_pipeline\setup_ocr.ps1
 ```
 
-The setup script verifies the PARSeq source revision and SHA-256 hashes of both default OCR checkpoints. RapidOCR installs its ONNX weights with its wheel. The default engine uses EasyOCR's CRAFT implementation and the original authors' PARSeq base recognition code and weights. [CRAFT implementation](https://github.com/JaidedAI/EasyOCR/blob/master/easyocr/detection.py) · [PARSeq implementation and checkpoints](https://github.com/baudm/parseq)
+The setup script verifies SHA-256 checksums for all four checkpoints and the reference archive. The PARSeq inference sources and configurations are bundled with LICENSE and NOTICE under `models/parseq`. RapidOCR installs its ONNX weights with its wheel. The default engine uses EasyOCR's CRAFT implementation and the original authors' PARSeq base recognition code and weights. [CRAFT implementation](https://github.com/JaidedAI/EasyOCR/blob/master/easyocr/detection.py) · [PARSeq implementation and checkpoints](https://github.com/baudm/parseq)
 
 ## Inference and outputs
 

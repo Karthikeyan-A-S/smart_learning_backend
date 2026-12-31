@@ -16,7 +16,7 @@ class CraftParseq:
         from easyocr.detection import copyStateDict
         repo = assets / "parseq"
         if not (repo / "strhub").is_dir():
-            raise FileNotFoundError("Set up the reference OCR models using setup_ocr.ps1")
+            raise FileNotFoundError("Restore smart_pipeline/models/parseq from Git")
         sys.path.insert(0, str(repo))
         from strhub.data.utils import Tokenizer
         from strhub.models.parseq.model import PARSeq
